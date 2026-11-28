@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import DownloadButton from "@/components/DownloadButton";
+import RelatedGuides from "@/components/RelatedGuides";
 import { Link } from "@/i18n/navigation";
 import { requireLocale } from "@/i18n/locale";
 import { fillAppVars, hreflangLanguages, localeUrl } from "@/lib/i18n-format";
@@ -210,6 +211,11 @@ export default async function MeebhoomiAdangalPage({ params }: PageProps) {
             </Link>
           </p>
         </section>
+
+        <RelatedGuides
+          className="mb-4"
+          links={["/meebhoomi-1b", "/village-map", "/webland-ap", "/blog", "/"]}
+        />
       </div>
     </>
   );

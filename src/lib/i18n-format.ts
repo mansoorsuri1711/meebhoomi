@@ -9,15 +9,19 @@ export const appVars = {
   price: APP.price,
 } as const;
 
+/** Strip next-intl rich tags like `<home>...</home>` for schema/meta plain text. */
+export function stripRichTags(text: string): string {
+  return text.replace(/<\/?[a-zA-Z][\w-]*>/g, "");
+}
+
 /** Replace `{version}`, `{fileSize}`, etc. in message strings from `t.raw()`. */
-export function fillAppVars(text: string, locale?: string): string {
-  const price = locale?.startsWith("hi") ? "निःशुल्क" : APP.price;
+export function fillAppVars(text: string): string {
   return text
     .replaceAll("{version}", APP.version)
     .replaceAll("{versionAlt}", APP.versionAlt)
     .replaceAll("{fileSize}", APP.fileSize)
     .replaceAll("{os}", APP.os)
-    .replaceAll("{price}", price);
+    .replaceAll("{price}", APP.price);
 }
 
 /** Absolute canonical URL for a locale + path. */

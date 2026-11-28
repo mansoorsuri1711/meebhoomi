@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import DownloadButton from "@/components/DownloadButton";
+import RelatedGuides from "@/components/RelatedGuides";
 import { Link } from "@/i18n/navigation";
 import { requireLocale } from "@/i18n/locale";
 import { appVars, fillAppVars, hreflangLanguages, localeUrl } from "@/lib/i18n-format";
@@ -229,10 +230,15 @@ export default async function Meebhoomi1BPage({ params }: PageProps) {
             <p className="text-muted leading-relaxed">{t("afterP")}</p>
           </section>
 
-          <section className="bg-white rounded-2xl p-8 mb-4 text-center border border-slate-200 shadow-sm">
+          <section className="bg-white rounded-2xl p-8 mb-10 text-center border border-slate-200 shadow-sm">
             <h2 className="text-2xl font-bold text-accent mb-4">{t("againTitle")}</h2>
             <DownloadButton label={tn("openPortal")} />
           </section>
+
+          <RelatedGuides
+            className="mb-4"
+            links={["/meebhoomi-adangal", "/village-map", "/webland-ap", "/bhu-naksha-ap", "/"]}
+          />
         </div>
       </article>
     </>

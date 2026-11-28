@@ -75,12 +75,13 @@
     "breadcrumbsHome": "Home",
     "officialPortalUrl": "https://meebhoomi.ap.gov.in/",
     "portalBadge": "Free · Official AP portal · Land records",
-    "free": "Free"
+    "free": "Free",
+    "relatedGuidesTitle": "Related guides"
   },
   "Home": {
     "h1": "Meebhoomi AP: Check 1B, Adangal and Village Maps Online",
     "subtitle": "మీ భూమి · Andhra Pradesh land records guide · Free to view · Telugu and English",
-    "intro": "Meebhoomi AP (మీ భూమి, also searched as mee bhoomi, meebhumi or mana bhoomi) is the Andhra Pradesh government's online window into land records. Instead of waiting in a queue at the village office, you can open the portal, choose your district, mandal and village, and read your 1-B, Adangal or village map on screen. Meebhoomi.org is an independent guide that explains each step in plain English so you know what to click, what each record means and what to do when something looks wrong.",
+    "intro": "<home>Meebhoomi AP</home> (మీ భూమి, also searched as mee bhoomi, meebhumi or mana bhoomi) is the Andhra Pradesh government's online window into land records. Instead of waiting in a queue at the village office, you can open the portal, choose your district, mandal and village, and read your 1-B, Adangal or village map on screen. <site>Meebhoomi.org</site> is an independent guide that explains each step in plain English so you know what to click, what each record means and what to do when something looks wrong.",
     "portalNote": "Important: meebhoomi.org is not the government website. All official records are on https://meebhoomi.ap.gov.in/. We never ask for your Aadhaar number, OTP or payment, and we cannot edit land records.",
     "tableTitle": "Meebhoomi AP Portal and Service Details",
     "table": {
@@ -102,7 +103,7 @@
       "season": "Department"
     },
     "whatTitle": "What Is Meebhoomi AP?",
-    "whatP1": "Meebhoomi is the land records portal of the Government of Andhra Pradesh, run under the revenue department. The name combines the Telugu words for \"your\" and \"land\", which is why you will often see it written as మీ భూమి. The portal brings together records that used to sit in village registers: the 1-B (Record of Rights), the Adangal (village account), village maps and several citizen services connected to land.",
+    "whatP1": "<home>Meebhoomi</home> is the land records portal of the Government of Andhra Pradesh, run under the revenue department. The name combines the Telugu words for \"your\" and \"land\", which is why you will often see it written as మీ భూమి. The portal brings together records that used to sit in village registers: the <oneb>1-B (Record of Rights)</oneb>, the <adangal>Adangal (village account)</adangal>, <maps>village maps</maps> and several citizen services connected to land.",
     "whatP2": "Most visitors arrive with one practical question. A buyer wants to confirm who is recorded as owner and how much land a survey number covers. A farmer wants an Adangal for a crop loan or insurance. A family wants to check whether Aadhaar is linked to the khata, or whether a plot appears in the disputed list. Meebhoomi answers these questions through searches that follow the same pattern: pick the location, enter a survey or khata number, complete the captcha and read the result.",
     "whatP3": "Keep in mind that the portal shows records as entered by the revenue department. It is an excellent first check, but it is not a title document. If you are buying or selling, combine it with the registered deed and the encumbrance certificate from the Registration department, and if you find an error, corrections are handled by revenue officials through the Webland system rather than on the public search pages.",
     "whyTitle": "Why Meebhoomi AP Matters for Landowners",
@@ -575,7 +576,8 @@
     "calcInvalid": "Enter a valid area and price greater than zero.",
     "calcPortalsTitle": "Andhra Pradesh official land portals",
     "calcPortalMeebhoomi": "Meebhoomi Portal (Land Records)",
-    "calcPortalIgrs": "AP IGRS (Registration & Stamps)"
+    "calcPortalIgrs": "AP IGRS (Registration & Stamps)",
+    "relatedGuidesTitle": "Related Meebhoomi guides"
   },
   "Download": {
     "h1": "Meebhoomi 1B / ROR: How to View and Print Your Record of Rights",
@@ -800,8 +802,8 @@
   },
   "About": {
     "h1": "About Meebhoomi.org",
-    "intro": "Meebhoomi.org is an independent educational website that explains how to use Meebhoomi AP (మీ భూమి), the Andhra Pradesh government's land records portal. We write step-by-step guides so that landowners, farmers and property buyers can find their 1-B, Adangal and village maps without confusion.",
-    "p1": "We started this site after noticing that many people struggle with the same questions: which record to open, what a column means and who to approach when a detail is wrong. Our goal is to answer those questions in plain English, with Telugu terms where they help.",
+    "intro": "Meebhoomi.org is an independent educational website that explains how to use <home>Meebhoomi AP</home> (మీ భూమి), the Andhra Pradesh government's land records portal. We write step-by-step guides so that landowners, farmers and property buyers can find their 1-B, Adangal and village maps without confusion.",
+    "p1": "<site>Meebhoomi.org</site> started after noticing that many people struggle with the same questions: which record to open, what a column means and who to approach when a detail is wrong. Our goal is to answer those questions in plain English, with Telugu terms where they help.",
     "p2": "Meebhoomi.org is not owned, operated or endorsed by the Government of Andhra Pradesh. The official portal is https://meebhoomi.ap.gov.in/, and all records should be viewed and verified there.",
     "coverTitle": "What We Cover",
     "cover": [

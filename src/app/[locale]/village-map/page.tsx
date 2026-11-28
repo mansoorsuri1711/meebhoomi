@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import DownloadButton from "@/components/DownloadButton";
+import RelatedGuides from "@/components/RelatedGuides";
 import { Link } from "@/i18n/navigation";
 import { requireLocale } from "@/i18n/locale";
 import { fillAppVars, hreflangLanguages, localeUrl } from "@/lib/i18n-format";
@@ -174,11 +175,16 @@ export default async function VillageMapPage({ params }: PageProps) {
             </div>
           </section>
 
-          <section className="bg-secondary rounded-2xl p-8 mb-4 text-center border border-accent/30">
+          <section className="bg-secondary rounded-2xl p-8 mb-10 text-center border border-accent/30">
             <h2 className="text-2xl font-bold text-accent mb-4">{t("ctaTitle")}</h2>
             <p className="text-muted mb-6 max-w-xl mx-auto">{t("ctaText")}</p>
             <DownloadButton label={tn("openPortal")} />
           </section>
+
+          <RelatedGuides
+            className="mb-4"
+            links={["/bhu-naksha-ap", "/meebhoomi-1b", "/meebhoomi-adangal", "/webland-ap", "/"]}
+          />
         </div>
       </article>
     </>

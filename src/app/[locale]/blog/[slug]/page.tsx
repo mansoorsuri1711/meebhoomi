@@ -220,15 +220,23 @@ export default async function BlogPostPage({ params }: PageProps) {
           </section>
         )}
 
-        <p className="mt-10 text-muted">
+        <p className="mt-10 text-muted flex flex-wrap gap-x-2 gap-y-1 items-center">
           <Link href="/meebhoomi-1b" className="text-accent hover:underline font-semibold">
-            {tn("download")}
+            {tn("oneB")}
           </Link>
-          {" · "}
+          <span className="text-slate-400" aria-hidden="true">·</span>
           <Link href="/meebhoomi-adangal" className="text-accent hover:underline font-semibold">
-            {tn("ios")}
+            {tn("adangal")}
           </Link>
-          {" · "}
+          <span className="text-slate-400" aria-hidden="true">·</span>
+          <Link href="/village-map" className="text-accent hover:underline font-semibold">
+            {tn("villageMap")}
+          </Link>
+          <span className="text-slate-400" aria-hidden="true">·</span>
+          <Link href="/webland-ap" className="text-accent hover:underline font-semibold">
+            {tn("webland")}
+          </Link>
+          <span className="text-slate-400" aria-hidden="true">·</span>
           <Link href="/blog" className="text-accent hover:underline font-semibold">
             {t("backToBlog")}
           </Link>

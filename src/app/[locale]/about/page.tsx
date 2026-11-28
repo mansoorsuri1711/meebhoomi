@@ -39,6 +39,13 @@ export default async function AboutPage({ params }: PageProps) {
   const tn = await getTranslations("Nav");
   const tc = await getTranslations("Common");
   const coverItems = t.raw("coverItems") as string[];
+  const coverHrefs = [
+    "/meebhoomi-1b",
+    "/village-map",
+    "/blog/meebhoomi-aadhaar-linking-epassbook",
+    "/blog/meebhoomi-rofr-land-dispute",
+    "/webland-ap",
+  ] as const;
 
   return (
     <article className="min-h-screen bg-primary py-12 px-4">
@@ -72,15 +79,34 @@ export default async function AboutPage({ params }: PageProps) {
               </Link>
             </div>
             <div className="md:w-2/3 space-y-4 text-muted leading-relaxed">
-              <p>{t("p1")}</p>
+              <p>
+                {t.rich("p1", {
+                  site: (chunks) => (
+                    <Link href="/" className="text-accent font-semibold hover:underline">
+                      {chunks}
+                    </Link>
+                  ),
+                })}
+              </p>
               <p>{t("p2")}</p>
             </div>
           </div>
 
           <h2 className="text-2xl font-bold text-accent mb-4">{t("coverTitle")}</h2>
           <ul className="list-disc pl-6 space-y-2 text-muted mb-8">
-            {coverItems.map((item) => (
-              <li key={item}>{item}</li>
+            {coverItems.map((item, i) => (
+              <li key={item}>
+                {coverHrefs[i] ? (
+                  <Link
+                    href={coverHrefs[i]}
+                    className="text-accent hover:underline"
+                  >
+                    {item}
+                  </Link>
+                ) : (
+                  item
+                )}
+              </li>
             ))}
           </ul>
 

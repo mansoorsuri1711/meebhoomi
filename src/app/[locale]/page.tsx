@@ -9,7 +9,7 @@ import PhoneFrame from "@/components/PhoneFrame";
 import { Link } from "@/i18n/navigation";
 import { imageObjectLicensing } from "@/lib/schemaImageLicensing";
 import { requireLocale } from "@/i18n/locale";
-import { fillAppVars, hreflangLanguages, localeUrl } from "@/lib/i18n-format";
+import { fillAppVars, hreflangLanguages, localeUrl, stripRichTags } from "@/lib/i18n-format";
 import {
   APP,
     HERO_IMAGE,
@@ -110,7 +110,7 @@ export default async function Home({ params }: PageProps) {
         "@id": `${SITE_ORIGIN}/#website`,
         url: pageUrl,
         name: SITE_NAME,
-        description: t("intro"),
+        description: stripRichTags(t("intro")),
         inLanguage: locale,
         publisher: { "@id": `${SITE_ORIGIN}/#organization` },
       },
@@ -165,7 +165,7 @@ export default async function Home({ params }: PageProps) {
         name: APP.name,
         alternateName: [APP.displayName, "మీ భూమి", "Mee Bhoomi"],
         serviceType: "Land records viewing",
-        description: t("whatP1"),
+        description: stripRichTags(t("whatP1")),
         provider: {
           "@type": "GovernmentOrganization",
           name: "Government of Andhra Pradesh — Revenue Department",
@@ -234,23 +234,48 @@ export default async function Home({ params }: PageProps) {
               </p>
             </div>
 
-            <p className="text-lg text-muted leading-relaxed">{t("intro")}</p>
+            <p className="text-lg text-muted leading-relaxed">
+              {t.rich("intro", {
+                home: (chunks) => (
+                  <Link href="/" className="text-accent font-semibold hover:underline">
+                    {chunks}
+                  </Link>
+                ),
+                site: (chunks) => (
+                  <Link href="/" className="text-accent font-semibold hover:underline">
+                    {chunks}
+                  </Link>
+                ),
+              })}
+            </p>
 
             <div
-              className="flex flex-col sm:flex-row sm:items-center gap-3 bg-secondary rounded-2xl px-5 py-4 border border-slate-200"
+              className="flex flex-wrap items-center gap-x-3 gap-y-2 bg-secondary rounded-2xl px-5 py-4 border border-slate-200"
               aria-label={`Rated ${APP.ratingValue} out of 5 from ${APP.ratingCountDisplay} ratings`}
             >
-              <div className="flex items-center gap-2">
+              <div className="flex shrink-0 items-center gap-2">
                 <span className="text-accent text-xl tracking-tight" aria-hidden="true">
                   ★★★★☆
                 </span>
                 <span className="text-ink text-2xl font-bold">{APP.ratingValue}</span>
               </div>
-              <div className="text-muted text-sm sm:text-base">
-                <span className="text-ink font-semibold">{APP.ratingCountDisplay}</span>{" "}
-                {tc("ratings")}
-                <span className="mx-2 text-slate-400">·</span>
-                <span>{tc("portalBadge")}</span>
+              <div className="flex min-w-0 flex-1 flex-wrap items-center gap-x-2 gap-y-1 text-muted text-sm sm:text-base leading-snug">
+                <span className="whitespace-nowrap">
+                  <span className="text-ink font-semibold">{APP.ratingCountDisplay}</span>{" "}
+                  {tc("ratings")}
+                </span>
+                {tc("portalBadge")
+                  .split("·")
+                  .map((part) => part.trim())
+                  .filter(Boolean)
+                  .map((part) => (
+                    <span key={part} className="inline-flex items-center gap-2 whitespace-nowrap">
+                      <span className="text-slate-400" aria-hidden="true">
+                        ·
+                      </span>
+                      <span>{part}</span>
+                    </span>
+                  ))}
               </div>
             </div>
 
@@ -370,7 +395,33 @@ export default async function Home({ params }: PageProps) {
             <h2 className="text-3xl font-bold text-accent">{t("whatTitle")}</h2>
           </div>
           <div className="space-y-6 text-muted leading-relaxed">
-            <p>{t("whatP1")}</p>
+            <p>
+              {t.rich("whatP1", {
+                home: (chunks) => (
+                  <Link href="/" className="text-accent font-semibold hover:underline">
+                    {chunks}
+                  </Link>
+                ),
+                oneb: (chunks) => (
+                  <Link href="/meebhoomi-1b" className="text-accent font-semibold hover:underline">
+                    {chunks}
+                  </Link>
+                ),
+                adangal: (chunks) => (
+                  <Link
+                    href="/meebhoomi-adangal"
+                    className="text-accent font-semibold hover:underline"
+                  >
+                    {chunks}
+                  </Link>
+                ),
+                maps: (chunks) => (
+                  <Link href="/village-map" className="text-accent font-semibold hover:underline">
+                    {chunks}
+                  </Link>
+                ),
+              })}
+            </p>
             <p>{t("whatP2")}</p>
             <p>{t("whatP3")}</p>
           </div>
