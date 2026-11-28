@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import { useLocale, useTranslations } from "next-intl";
 import { IGRS_PORTAL_URL, OFFICIAL_PORTAL_URL } from "@/lib/site";
 
 type Unit = "acre" | "cent" | "sqyard" | "sqmeter";
@@ -22,13 +23,22 @@ const RATES = {
 
 const WOMAN_STAMP_RELIEF = 0.01; // illustrative 1% relief when ownership = woman
 
-function formatInr(n: number) {
-  return new Intl.NumberFormat("en-IN", {
+function formatInr(n: number, locale: string) {
+  return new Intl.NumberFormat(locale.startsWith("hi") ? "hi-IN" : "en-IN", {
     style: "currency",
     currency: "INR",
     maximumFractionDigits: 0,
   }).format(Math.max(0, Math.round(n)));
 }
+
+const fieldClass =
+  "mt-1.5 w-full rounded-xl border border-slate-200 bg-secondary px-3 py-2.5 text-ink outline-none focus:border-accent";
+
+/** Native select chevron is often misaligned; use a centered custom arrow. */
+const selectClass =
+  `${fieldClass} appearance-none bg-no-repeat pr-10 ` +
+  "[background-image:url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 fill=%22none%22 viewBox=%220 0 24 24%22 stroke=%22%234A5B73%22 stroke-width=%222%22%3E%3Cpath stroke-linecap=%22round%22 stroke-linejoin=%22round%22 d=%22M19 9l-7 7-7-7%22/%3E%3C/svg%3E')] " +
+  "[background-position:right_0.75rem_center] [background-size:1.1rem]";
 
 export default function LandValueCalculator({
   title,
@@ -39,6 +49,8 @@ export default function LandValueCalculator({
   subtitle: string;
   disclaimer: string;
 }) {
+  const t = useTranslations("Home");
+  const locale = useLocale();
   const [area, setArea] = useState("1");
   const [unit, setUnit] = useState<Unit>("acre");
   const [price, setPrice] = useState("1200000");
@@ -104,35 +116,35 @@ export default function LandValueCalculator({
 
         <form onSubmit={onCalculate} className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           <label className="block text-sm">
-            <span className="font-semibold text-ink">Land area</span>
+            <span className="font-semibold text-ink">{t("calcLandArea")}</span>
             <input
               type="number"
               min="0"
               step="any"
               value={area}
               onChange={(e) => setArea(e.target.value)}
-              placeholder="e.g. 1.5"
-              className="mt-1.5 w-full rounded-xl border border-slate-200 bg-secondary px-3 py-2.5 text-ink outline-none focus:border-accent"
+              placeholder={t("calcAreaPlaceholder")}
+              className={fieldClass}
               required
             />
           </label>
 
           <label className="block text-sm">
-            <span className="font-semibold text-ink">Area unit</span>
+            <span className="font-semibold text-ink">{t("calcAreaUnit")}</span>
             <select
               value={unit}
               onChange={(e) => setUnit(e.target.value as Unit)}
-              className="mt-1.5 w-full rounded-xl border border-slate-200 bg-secondary px-3 py-2.5 text-ink outline-none focus:border-accent"
+              className={selectClass}
             >
-              <option value="acre">Acre</option>
-              <option value="cent">Cent</option>
-              <option value="sqyard">Sq. Yard</option>
-              <option value="sqmeter">Sq. Meter</option>
+              <option value="acre">{t("calcUnitAcre")}</option>
+              <option value="cent">{t("calcUnitCent")}</option>
+              <option value="sqyard">{t("calcUnitSqYard")}</option>
+              <option value="sqmeter">{t("calcUnitSqMeter")}</option>
             </select>
           </label>
 
           <label className="block text-sm">
-            <span className="font-semibold text-ink">Price per unit (₹)</span>
+            <span className="font-semibold text-ink">{t("calcPricePerUnit")}</span>
             <input
               type="number"
               min="0"
@@ -140,43 +152,43 @@ export default function LandValueCalculator({
               value={price}
               onChange={(e) => setPrice(e.target.value)}
               placeholder="e.g. 1200000"
-              className="mt-1.5 w-full rounded-xl border border-slate-200 bg-secondary px-3 py-2.5 text-ink outline-none focus:border-accent"
+              className={fieldClass}
               required
             />
           </label>
 
           <label className="block text-sm">
-            <span className="font-semibold text-ink">Area classification</span>
+            <span className="font-semibold text-ink">{t("calcAreaClass")}</span>
             <select
               value={zone}
               onChange={(e) => setZone(e.target.value as Zone)}
-              className="mt-1.5 w-full rounded-xl border border-slate-200 bg-secondary px-3 py-2.5 text-ink outline-none focus:border-accent"
+              className={selectClass}
             >
-              <option value="urban">Urban area</option>
-              <option value="rural">Rural area</option>
+              <option value="urban">{t("calcZoneUrban")}</option>
+              <option value="rural">{t("calcZoneRural")}</option>
             </select>
           </label>
 
           <label className="block text-sm">
-            <span className="font-semibold text-ink">Type of ownership</span>
+            <span className="font-semibold text-ink">{t("calcOwnership")}</span>
             <select
               value={owner}
               onChange={(e) => setOwner(e.target.value as Owner)}
-              className="mt-1.5 w-full rounded-xl border border-slate-200 bg-secondary px-3 py-2.5 text-ink outline-none focus:border-accent"
+              className={selectClass}
             >
-              <option value="general">General</option>
-              <option value="woman">Woman (illustrative stamp relief)</option>
+              <option value="general">{t("calcOwnerGeneral")}</option>
+              <option value="woman">{t("calcOwnerWoman")}</option>
             </select>
           </label>
 
           <label className="block text-sm">
-            <span className="font-semibold text-ink">Survey number (optional)</span>
+            <span className="font-semibold text-ink">{t("calcSurvey")}</span>
             <input
               type="text"
               value={survey}
               onChange={(e) => setSurvey(e.target.value)}
-              placeholder="e.g. 12/4"
-              className="mt-1.5 w-full rounded-xl border border-slate-200 bg-secondary px-3 py-2.5 text-ink outline-none focus:border-accent"
+              placeholder={t("calcSurveyPlaceholder")}
+              className={fieldClass}
             />
           </label>
 
@@ -185,7 +197,7 @@ export default function LandValueCalculator({
               type="submit"
               className="w-full sm:w-auto rounded-full bg-accent px-8 py-3 text-base font-semibold text-white shadow-sm transition hover:brightness-95"
             >
-              Calculate budget
+              {t("calcSubmit")}
             </button>
           </div>
         </form>
@@ -193,36 +205,40 @@ export default function LandValueCalculator({
         {submitted && result && (
           <div className="mt-8 rounded-2xl border border-slate-200 bg-secondary/60 p-5 md:p-6">
             <h3 className="text-lg font-bold text-ink mb-4">
-              Estimated budget{survey ? ` · Survey ${survey}` : ""}
+              {t("calcResultTitle")}
+              {survey ? ` · ${t("calcSurveySuffix", { survey })}` : ""}
             </h3>
             <dl className="grid gap-3 sm:grid-cols-2">
               <div className="rounded-xl bg-white border border-slate-200 px-4 py-3">
-                <dt className="text-xs uppercase tracking-wide text-slate-500">Market value</dt>
-                <dd className="text-xl font-bold text-ink mt-1">{formatInr(result.marketValue)}</dd>
+                <dt className="text-xs uppercase tracking-wide text-slate-500">{t("calcMarketValue")}</dt>
+                <dd className="text-xl font-bold text-ink mt-1">{formatInr(result.marketValue, locale)}</dd>
               </div>
               <div className="rounded-xl bg-white border border-slate-200 px-4 py-3">
                 <dt className="text-xs uppercase tracking-wide text-slate-500">
-                  Stamp duty ({(result.stampRate * 100).toFixed(1)}%)
+                  {t("calcStampDuty", { rate: (result.stampRate * 100).toFixed(1) })}
                 </dt>
-                <dd className="text-xl font-bold text-ink mt-1">{formatInr(result.stamp)}</dd>
+                <dd className="text-xl font-bold text-ink mt-1">{formatInr(result.stamp, locale)}</dd>
               </div>
               <div className="rounded-xl bg-white border border-slate-200 px-4 py-3">
                 <dt className="text-xs uppercase tracking-wide text-slate-500">
-                  Transfer duty ({(result.transferRate * 100).toFixed(1)}%)
+                  {t("calcTransferDuty", { rate: (result.transferRate * 100).toFixed(1) })}
                 </dt>
-                <dd className="text-xl font-bold text-ink mt-1">{formatInr(result.transfer)}</dd>
+                <dd className="text-xl font-bold text-ink mt-1">{formatInr(result.transfer, locale)}</dd>
               </div>
               <div className="rounded-xl bg-white border border-slate-200 px-4 py-3">
                 <dt className="text-xs uppercase tracking-wide text-slate-500">
-                  Registration ({(result.registrationRate * 100).toFixed(1)}%)
+                  {t("calcRegistration", { rate: (result.registrationRate * 100).toFixed(1) })}
                 </dt>
-                <dd className="text-xl font-bold text-ink mt-1">{formatInr(result.registration)}</dd>
+                <dd className="text-xl font-bold text-ink mt-1">{formatInr(result.registration, locale)}</dd>
               </div>
               <div className="rounded-xl bg-white border border-accent/40 px-4 py-3 sm:col-span-2">
-                <dt className="text-xs uppercase tracking-wide text-accent">Total estimated outlay</dt>
-                <dd className="text-2xl font-bold text-accent mt-1">{formatInr(result.total)}</dd>
+                <dt className="text-xs uppercase tracking-wide text-accent">{t("calcTotalOutlay")}</dt>
+                <dd className="text-2xl font-bold text-accent mt-1">{formatInr(result.total, locale)}</dd>
                 <p className="text-xs text-muted mt-2">
-                  Duties only: {formatInr(result.duties)} · ≈ {result.acres.toFixed(4)} acre equivalent
+                  {t("calcDutiesNote", {
+                    duties: formatInr(result.duties, locale),
+                    acres: result.acres.toFixed(4),
+                  })}
                 </p>
               </div>
             </dl>
@@ -230,11 +246,11 @@ export default function LandValueCalculator({
         )}
 
         {submitted && !result && (
-          <p className="mt-6 text-sm text-red-600">Enter a valid area and price greater than zero.</p>
+          <p className="mt-6 text-sm text-red-600">{t("calcInvalid")}</p>
         )}
 
         <div className="mt-8">
-          <h3 className="text-base font-bold text-ink mb-3">Andhra Pradesh official land portals</h3>
+          <h3 className="text-base font-bold text-ink mb-3">{t("calcPortalsTitle")}</h3>
           <ul className="grid gap-3 sm:grid-cols-2">
             <li>
               <a
@@ -243,7 +259,7 @@ export default function LandValueCalculator({
                 rel="noopener noreferrer"
                 className="flex items-center justify-between gap-3 rounded-xl border border-slate-200 bg-secondary px-4 py-3.5 text-sm font-semibold text-ink hover:border-accent/50"
               >
-                <span>Meebhoomi Portal (Land Records)</span>
+                <span>{t("calcPortalMeebhoomi")}</span>
                 <span aria-hidden="true" className="text-accent">→</span>
               </a>
             </li>
@@ -254,7 +270,7 @@ export default function LandValueCalculator({
                 rel="noopener noreferrer"
                 className="flex items-center justify-between gap-3 rounded-xl border border-slate-200 bg-secondary px-4 py-3.5 text-sm font-semibold text-ink hover:border-accent/50"
               >
-                <span>AP IGRS (Registration &amp; Stamps)</span>
+                <span>{t("calcPortalIgrs")}</span>
                 <span aria-hidden="true" className="text-accent">→</span>
               </a>
             </li>

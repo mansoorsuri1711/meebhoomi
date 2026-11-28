@@ -61,6 +61,7 @@ function MenuButton({ onClick, isOpen }: { onClick: () => void; isOpen?: boolean
 
 export default function MobileNavigation() {
   const t = useTranslations('Nav');
+  const tCommon = useTranslations('Common');
   const { isOpen, setIsOpen } = useMobileMenu();
   const pathname = usePathname();
   const [mounted, setMounted] = useState(false);
@@ -305,7 +306,7 @@ export default function MobileNavigation() {
           {t('openPortal')}
         </a>
         <p className="text-center text-slate-500 text-xs mt-3">
-          {APP.price} · {APP.os} · {APP.versionAlt}
+          {tCommon('free')} · {APP.os} · {APP.versionAlt}
         </p>
       </div>
     </div>

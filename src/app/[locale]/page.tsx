@@ -230,7 +230,7 @@ export default async function Home({ params }: PageProps) {
                 <span className="mx-1.5 text-accent/70" aria-hidden="true">
                   ·
                 </span>
-                <span className="inline-block whitespace-nowrap">{APP.price}</span>
+                <span className="inline-block whitespace-nowrap">{tc("free")}</span>
               </p>
             </div>
 
@@ -288,7 +288,7 @@ export default async function Home({ params }: PageProps) {
                 <svg className="w-6 h-6 mb-3 text-accent mx-auto" fill="currentColor" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
                   <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z" />
                 </svg>
-                <div className="text-ink text-2xl font-bold mb-1">{APP.price}</div>
+                <div className="text-ink text-2xl font-bold mb-1">{tc("free")}</div>
                 <div className="text-slate-500 text-sm">{tc("appSize")}</div>
               </div>
             </div>
@@ -338,7 +338,7 @@ export default async function Home({ params }: PageProps) {
                   [t("table.version"), `${APP.version} (${APP.versionAlt})`],
                   [t("table.size"), APP.fileSize],
                   [t("table.os"), `${APP.os} — ${APP.osNote}`],
-                  [t("table.price"), APP.price],
+                  [t("table.price"), tc("free")],
                   [
                     t("table.rating"),
                     `${APP.ratingValue} / 5 (${APP.ratingCountDisplay} ${tc("ratings")}) · ${tc("portalBadge")}`,

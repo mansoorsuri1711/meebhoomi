@@ -161,7 +161,7 @@ export default async function Meebhoomi1BPage({ params }: PageProps) {
             <p className="text-muted mb-6 max-w-xl mx-auto">{t("ctaText")}</p>
             <DownloadButton label={tn("openPortal")} />
             <p className="text-slate-500 text-sm mt-4">
-              {APP.packageId} · {APP.os} · {APP.price}
+              {APP.packageId} · {APP.os} · {tc("free")}
             </p>
           </section>
 
@@ -177,7 +177,7 @@ export default async function Meebhoomi1BPage({ params }: PageProps) {
                     [th("table.version"), `${APP.version} (${APP.versionAlt})`],
                     [th("table.size"), APP.fileSize],
                     [th("table.os"), `${APP.os} — ${APP.osNote}`],
-                    [th("table.price"), APP.price],
+                    [th("table.price"), tc("free")],
                     [
                       th("table.rating"),
                       `${APP.ratingValue} / 5 · ${APP.ratingCountDisplay} ${tc("ratings")} · ${tc("portalBadge")}`,

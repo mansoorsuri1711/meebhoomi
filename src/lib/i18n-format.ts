@@ -10,13 +10,14 @@ export const appVars = {
 } as const;
 
 /** Replace `{version}`, `{fileSize}`, etc. in message strings from `t.raw()`. */
-export function fillAppVars(text: string): string {
+export function fillAppVars(text: string, locale?: string): string {
+  const price = locale?.startsWith("hi") ? "निःशुल्क" : APP.price;
   return text
     .replaceAll("{version}", APP.version)
     .replaceAll("{versionAlt}", APP.versionAlt)
     .replaceAll("{fileSize}", APP.fileSize)
     .replaceAll("{os}", APP.os)
-    .replaceAll("{price}", APP.price);
+    .replaceAll("{price}", price);
 }
 
 /** Absolute canonical URL for a locale + path. */
