@@ -59,7 +59,7 @@ export default async function BlogIndexPage({ params }: PageProps) {
             key={post.slug}
             className="bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden hover:border-accent/40 transition-colors"
           >
-            <Link href={`/blog/${post.slug}` as "/blog/magic-brawl-guvenli-mi"}>
+            <Link href={`/blog/${post.slug}` as "/blog/how-to-check-land-details-in-ap"}>
               <div className="flex gap-5 p-5">
                 <Image
                   src={post.image}

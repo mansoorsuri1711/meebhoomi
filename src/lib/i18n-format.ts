@@ -1,4 +1,4 @@
-import { defaultLocale } from "@/i18n/config";
+import { defaultLocale, type Locale } from "@/i18n/config";
 import { APP, SITE_ORIGIN } from "./site";
 
 export const appVars = {
@@ -19,17 +19,32 @@ export function fillAppVars(text: string): string {
     .replaceAll("{price}", APP.price);
 }
 
-/** Absolute URL for a path (Turkish-only site — no locale prefix). */
-export function localeUrl(_locale: string, path: string = "/"): string {
+/** Absolute canonical URL for a locale + path. */
+export function localeUrl(locale: string, path: string = "/"): string {
   const p = path.startsWith("/") ? path : `/${path}`;
-  return p === "/" ? SITE_ORIGIN : `${SITE_ORIGIN}${p}`;
+  if (locale === defaultLocale) {
+    return p === "/" ? SITE_ORIGIN : `${SITE_ORIGIN}${p}`;
+  }
+  return p === "/" ? `${SITE_ORIGIN}/${locale}` : `${SITE_ORIGIN}/${locale}${p}`;
 }
 
-/** hreflang map — Turkish only. */
+/** hreflang map for English + Hindi (India). */
 export function hreflangLanguages(path: string = "/"): Record<string, string> {
-  const url = localeUrl(defaultLocale, path);
   return {
-    tr: url,
-    "x-default": url,
+    en: localeUrl("en", path),
+    "en-IN": localeUrl("en", path),
+    hi: localeUrl("hi", path),
+    "hi-IN": localeUrl("hi", path),
+    "x-default": localeUrl(defaultLocale, path),
   };
 }
+
+export function ogLocale(locale: string): string {
+  return locale === "hi" ? "hi_IN" : "en_IN";
+}
+
+export function isHindi(locale: string): locale is "hi" {
+  return locale === "hi";
+}
+
+export type { Locale };

@@ -21,79 +21,35 @@ const nextConfig = {
 
   async redirects() {
     return [
-      // English / old Magic Brawl paths → Turkish slugs
-      {
-        source: '/download-magic-brawl',
-        destination: '/magic-brawl-apk-indir',
-        permanent: true,
-      },
-      {
-        source: '/magic-brawl-for-pc',
-        destination: '/magic-brawl-pc',
-        permanent: true,
-      },
-      {
-        source: '/magic-brawl-ios',
-        destination: '/magic-brawl-ios-indir',
-        permanent: true,
-      },
-      {
-        source: '/about-us',
-        destination: '/hakkimizda',
-        permanent: true,
-      },
-      {
-        source: '/about',
-        destination: '/hakkimizda',
-        permanent: true,
-      },
-      {
-        source: '/contact-us',
-        destination: '/iletisim',
-        permanent: true,
-      },
-      {
-        source: '/privacy',
-        destination: '/gizlilik-politikasi',
-        permanent: true,
-      },
-      {
-        source: '/disclaimer',
-        destination: '/sorumluluk-reddi',
-        permanent: true,
-      },
-      {
-        source: '/blog/magic-brawl-vs-nulls-brawl',
-        destination: '/blog/magic-brawl-nulls-brawl-farki',
-        permanent: true,
-      },
-      {
-        source: '/blog/magic-brawl-pin-voucher-rehberi',
-        destination: '/blog/hileli-brawl-stars-2026',
-        permanent: true,
-      },
-      {
-        source: '/blog/magic-brawl-season-23-starr-toon',
-        destination: '/blog/eski-brawl-stars-apk',
-        permanent: true,
-      },
-      // Legacy Master Royale paths
-      {
-        source: '/download-master-royale',
-        destination: '/magic-brawl-apk-indir',
-        permanent: true,
-      },
-      {
-        source: '/master-royale-for-pc',
-        destination: '/magic-brawl-pc',
-        permanent: true,
-      },
-      {
-        source: '/vanilla-vs-infinity',
-        destination: '/magic-brawl-ios-indir',
-        permanent: true,
-      },
-      // Former multi-language prefixes → Turkish-only URLs
+      // Legacy Magic Brawl / Turkish paths → Meebhoomi
+      { source: '/magic-brawl-apk-indir', destination: '/meebhoomi-1b', permanent: true },
+      { source: '/magic-brawl-ios-indir', destination: '/meebhoomi-adangal', permanent: true },
+      { source: '/magic-brawl-pc', destination: '/village-map', permanent: true },
+      { source: '/meebhoomi-app', destination: '/village-map', permanent: true },
+      { source: '/download-magic-brawl', destination: '/meebhoomi-1b', permanent: true },
+      { source: '/magic-brawl-for-pc', destination: '/village-map', permanent: true },
+      { source: '/magic-brawl-ios', destination: '/meebhoomi-adangal', permanent: true },
+      { source: '/hakkimizda', destination: '/about', permanent: true },
+      { source: '/iletisim', destination: '/contact', permanent: true },
+      { source: '/gizlilik-politikasi', destination: '/privacy-policy', permanent: true },
+      { source: '/sorumluluk-reddi', destination: '/disclaimer', permanent: true },
+      { source: '/about-us', destination: '/about', permanent: true },
+      { source: '/contact-us', destination: '/contact', permanent: true },
+      { source: '/privacy', destination: '/privacy-policy', permanent: true },
+      { source: '/blog/magic-brawl-guvenli-mi', destination: '/blog/how-to-check-land-details-in-ap', permanent: true },
+      { source: '/blog/magic-brawl-nulls-brawl-farki', destination: '/blog/meebhoomi-ap-login-portal-guide', permanent: true },
+      { source: '/blog/hileli-brawl-stars-2026', destination: '/blog/meebhoomi-aadhaar-linking-epassbook', permanent: true },
+      { source: '/blog/eski-brawl-stars-apk', destination: '/blog/meebhoomi-rofr-land-dispute', permanent: true },
+      { source: '/blog/magic-brawl-vs-nulls-brawl', destination: '/blog/meebhoomi-ap-login-portal-guide', permanent: true },
+      { source: '/blog/magic-brawl-pin-voucher-rehberi', destination: '/blog/meebhoomi-aadhaar-linking-epassbook', permanent: true },
+      { source: '/blog/magic-brawl-season-23-starr-toon', destination: '/blog/meebhoomi-rofr-land-dispute', permanent: true },
+      { source: '/download-master-royale', destination: '/meebhoomi-1b', permanent: true },
+      { source: '/master-royale-for-pc', destination: '/village-map', permanent: true },
+      { source: '/vanilla-vs-infinity', destination: '/meebhoomi-adangal', permanent: true },
+      { source: '/webland', destination: '/webland-ap', permanent: true },
+      { source: '/bhu-naksha', destination: '/bhu-naksha-ap', permanent: true },
+      { source: '/bhunaksha', destination: '/bhu-naksha-ap', permanent: true },
+      // Former locale prefixes (not Hindi) → English unprefixed URLs
       {
         source: '/:locale(en|fr|es|pt|de|it|tr)',
         destination: '/',

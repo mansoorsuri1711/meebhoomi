@@ -3,32 +3,31 @@ import Script from "next/script";
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import DownloadButton from "@/components/DownloadButton";
 import { Link } from "@/i18n/navigation";
 import { requireLocale } from "@/i18n/locale";
 import { fillAppVars, hreflangLanguages, localeUrl } from "@/lib/i18n-format";
 import { imageObjectLicensing } from "@/lib/schemaImageLicensing";
 import {
-  APP,
-  DOWNLOAD_IPA_URL,
+  OFFICIAL_PORTAL_URL,
   HERO_IMAGE,
   SITE_NAME,
   SITE_ORIGIN,
 } from "@/lib/site";
-import { ASSETS } from "@/lib/assets";
 
 type PageProps = { params: Promise<{ locale: string }> };
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const locale = requireLocale((await params).locale);
   const t = await getTranslations({ locale, namespace: "Meta" });
-  const url = localeUrl(locale, "/magic-brawl-ios-indir");
+  const url = localeUrl(locale, "/meebhoomi-adangal");
 
   return {
     title: t("iosTitle"),
     description: t("iosDescription"),
     alternates: {
       canonical: url,
-      languages: hreflangLanguages("/magic-brawl-ios-indir"),
+      languages: hreflangLanguages("/meebhoomi-adangal"),
     },
     openGraph: {
       title: t("iosTitle"),
@@ -47,13 +46,13 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   };
 }
 
-export default async function MagicBrawlIosPage({ params }: PageProps) {
+export default async function MeebhoomiAdangalPage({ params }: PageProps) {
   const locale = requireLocale((await params).locale);
   setRequestLocale(locale);
 
   const t = await getTranslations("Ios");
   const tn = await getTranslations("Nav");
-  const pageUrl = localeUrl(locale, "/magic-brawl-ios-indir");
+  const pageUrl = localeUrl(locale, "/meebhoomi-adangal");
 
   const steps = (t.raw("steps") as string[]).map(fillAppVars);
   const tips = (t.raw("tips") as string[]).map(fillAppVars);
@@ -73,7 +72,7 @@ export default async function MagicBrawlIosPage({ params }: PageProps) {
           {
             "@type": "ListItem",
             position: 1,
-            name: "Ana Sayfa",
+            name: "Home",
             item: localeUrl(locale, "/"),
           },
           {
@@ -122,7 +121,7 @@ export default async function MagicBrawlIosPage({ params }: PageProps) {
         <Breadcrumbs
           items={[
             { label: tn("home"), href: "/" },
-            { label: tn("ios"), href: "/magic-brawl-ios-indir" },
+            { label: tn("adangal"), href: "/meebhoomi-adangal" },
           ]}
         />
 
@@ -130,24 +129,14 @@ export default async function MagicBrawlIosPage({ params }: PageProps) {
           <div>
             <h1 className="text-4xl md:text-5xl font-bold text-ink mb-4">{t("h1")}</h1>
             <p className="text-muted text-lg leading-relaxed mb-6">{t("intro")}</p>
-            <a
-              href={DOWNLOAD_IPA_URL}
-              className="download-btn inline-flex items-center px-8 py-4 text-ink font-semibold text-lg rounded-full border-2 border-sky bg-white hover:bg-sky/10 shadow-sm transition-all"
-            >
-              <span>{tn("downloadNow")} IPA</span>
-              <div className="download-icon ml-3 bg-[#f97316] text-white rounded-full p-2">
-                <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
-                </svg>
-              </div>
-            </a>
+            <DownloadButton label={tn("openPortal")} href={OFFICIAL_PORTAL_URL} />
             <p className="text-slate-500 text-sm mt-4">
-              {APP.version} · Magic Brawl iOS / IPA
+              Official portal · meebhoomi.ap.gov.in
             </p>
           </div>
           <div className="flex justify-center">
             <Image
-              src={ASSETS.hero}
+              src="/mee-adangala-with-katha-number.webp"
               alt={t("h1")}
               width={320}
               height={320}
@@ -197,21 +186,23 @@ export default async function MagicBrawlIosPage({ params }: PageProps) {
           <p className="text-muted max-w-2xl mx-auto mb-6">{t("ctaText")}</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a
-              href={DOWNLOAD_IPA_URL}
+              href={OFFICIAL_PORTAL_URL}
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex items-center justify-center min-h-[3.5rem] px-8 py-3 rounded-full border-2 border-sky bg-white text-ink font-semibold hover:bg-sky/10"
             >
-              IPA {tn("downloadNow")}
+              {tn("openPortal")}
             </a>
             <Link
-              href="/magic-brawl-apk-indir"
+              href="/meebhoomi-1b"
               className="inline-flex items-center justify-center min-h-[3.5rem] px-8 py-3 rounded-full border-2 border-accent text-ink font-semibold hover:bg-accent/10"
             >
-              Android APK
+              {tn("oneB")}
             </Link>
           </div>
           <p className="text-sm text-slate-500 mt-6">
-            <Link href="/magic-brawl-pc" className="text-accent hover:underline">
-              {tn("pc")}
+            <Link href="/village-map" className="text-accent hover:underline">
+              {tn("villageMap")}
             </Link>
             {" · "}
             <Link href="/" className="text-accent hover:underline">

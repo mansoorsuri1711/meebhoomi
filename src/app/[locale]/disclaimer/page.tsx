@@ -11,14 +11,14 @@ type PageProps = { params: Promise<{ locale: string }> };
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const locale = requireLocale((await params).locale);
   const t = await getTranslations({ locale, namespace: "Meta" });
-  const url = localeUrl(locale, "/sorumluluk-reddi");
+  const url = localeUrl(locale, "/disclaimer");
 
   return {
     title: t("disclaimerTitle"),
     description: t("disclaimerDescription"),
     alternates: {
       canonical: url,
-      languages: hreflangLanguages("/sorumluluk-reddi"),
+      languages: hreflangLanguages("/disclaimer"),
     },
     openGraph: {
       title: t("disclaimerTitle"),
@@ -79,11 +79,11 @@ export default async function Disclaimer({ params }: PageProps) {
               {SUPPORT_EMAIL}
             </a>
             {" · "}
-            <Link href="/iletisim" className="text-accent hover:underline">
+            <Link href="/contact" className="text-accent hover:underline">
               Contact
             </Link>
             {" · "}
-            <Link href="/gizlilik-politikasi" className="text-accent hover:underline">
+            <Link href="/privacy-policy" className="text-accent hover:underline">
               {tf("privacy")}
             </Link>
           </p>

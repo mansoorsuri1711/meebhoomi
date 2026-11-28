@@ -1,26 +1,29 @@
-export const locales = ["tr"] as const;
+export const locales = ["en", "hi"] as const;
 export type Locale = (typeof locales)[number];
-export const defaultLocale: Locale = "tr";
+export const defaultLocale: Locale = "en";
 
 export const localeNames: Record<
   Locale,
-  { label: string; native: string; flag: string }
+  { label: string; native: string; short: string }
 > = {
-  tr: { label: "Turkish", native: "TÜRKÇE", flag: "🇹🇷" },
+  en: { label: "English", native: "English", short: "EN" },
+  hi: { label: "Hindi", native: "हिन्दी", short: "HI" },
 };
 
 export const pathnames = {
   "/": "/",
-  "/magic-brawl-apk-indir": "/magic-brawl-apk-indir",
-  "/magic-brawl-ios-indir": "/magic-brawl-ios-indir",
-  "/magic-brawl-pc": "/magic-brawl-pc",
+  "/meebhoomi-1b": "/meebhoomi-1b",
+  "/meebhoomi-adangal": "/meebhoomi-adangal",
+  "/village-map": "/village-map",
+  "/webland-ap": "/webland-ap",
+  "/bhu-naksha-ap": "/bhu-naksha-ap",
   "/blog": "/blog",
-  "/blog/magic-brawl-guvenli-mi": "/blog/magic-brawl-guvenli-mi",
-  "/blog/magic-brawl-nulls-brawl-farki": "/blog/magic-brawl-nulls-brawl-farki",
-  "/blog/hileli-brawl-stars-2026": "/blog/hileli-brawl-stars-2026",
-  "/blog/eski-brawl-stars-apk": "/blog/eski-brawl-stars-apk",
-  "/hakkimizda": "/hakkimizda",
-  "/iletisim": "/iletisim",
-  "/gizlilik-politikasi": "/gizlilik-politikasi",
-  "/sorumluluk-reddi": "/sorumluluk-reddi",
+  "/blog/how-to-check-land-details-in-ap": "/blog/how-to-check-land-details-in-ap",
+  "/blog/meebhoomi-ap-login-portal-guide": "/blog/meebhoomi-ap-login-portal-guide",
+  "/blog/meebhoomi-aadhaar-linking-epassbook": "/blog/meebhoomi-aadhaar-linking-epassbook",
+  "/blog/meebhoomi-rofr-land-dispute": "/blog/meebhoomi-rofr-land-dispute",
+  "/about": "/about",
+  "/contact": "/contact",
+  "/privacy-policy": "/privacy-policy",
+  "/disclaimer": "/disclaimer",
 } as const;

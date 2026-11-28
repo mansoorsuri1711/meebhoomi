@@ -10,9 +10,7 @@ import { appVars, fillAppVars, hreflangLanguages, localeUrl } from "@/lib/i18n-f
 import { imageObjectLicensing } from "@/lib/schemaImageLicensing";
 import {
   APP,
-  DOWNLOAD_APK_URL,
   HERO_IMAGE,
-  LOGO_IMAGE,
   SITE_NAME,
   SITE_ORIGIN,
 } from "@/lib/site";
@@ -22,17 +20,14 @@ type PageProps = { params: Promise<{ locale: string }> };
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const locale = requireLocale((await params).locale);
   const t = await getTranslations({ locale, namespace: "Meta" });
-  const url = localeUrl(locale, "/magic-brawl-apk-indir");
+  const url = localeUrl(locale, "/meebhoomi-1b");
 
   return {
     title: t("downloadTitle"),
-    description: t("downloadDescription", {
-      version: APP.version,
-      fileSize: APP.fileSize,
-    }),
+    description: t("downloadDescription"),
     alternates: {
       canonical: url,
-      languages: hreflangLanguages("/magic-brawl-apk-indir"),
+      languages: hreflangLanguages("/meebhoomi-1b"),
     },
     robots: {
       index: true,
@@ -44,10 +39,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     },
     openGraph: {
       title: t("downloadTitle"),
-      description: t("downloadDescription", {
-        version: APP.version,
-        fileSize: APP.fileSize,
-      }),
+      description: t("downloadDescription"),
       url,
       siteName: SITE_NAME,
       type: "website",
@@ -56,16 +48,13 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     twitter: {
       card: "summary_large_image",
       title: t("downloadTitle"),
-      description: t("downloadDescription", {
-        version: APP.version,
-        fileSize: APP.fileSize,
-      }),
+      description: t("downloadDescription"),
       images: [HERO_IMAGE],
     },
   };
 }
 
-export default async function DownloadMagicBrawlPage({ params }: PageProps) {
+export default async function Meebhoomi1BPage({ params }: PageProps) {
   const { locale } = await params;
   setRequestLocale(locale);
 
@@ -73,7 +62,7 @@ export default async function DownloadMagicBrawlPage({ params }: PageProps) {
   const tn = await getTranslations("Nav");
   const tc = await getTranslations("Common");
   const th = await getTranslations("Home");
-  const pageUrl = localeUrl(locale, "/magic-brawl-apk-indir");
+  const pageUrl = localeUrl(locale, "/meebhoomi-1b");
 
   const installSteps = (t.raw("installSteps") as string[]).map(fillAppVars);
   const iosSteps = t.raw("iosSteps") as string[];
@@ -95,35 +84,11 @@ export default async function DownloadMagicBrawlPage({ params }: PageProps) {
         },
       },
       {
-        "@type": "SoftwareApplication",
-        name: APP.name,
-        alternateName: APP.displayName,
-        operatingSystem: "Android",
-        applicationCategory: "GameApplication",
-        image: HERO_IMAGE,
-        logo: LOGO_IMAGE,
-        softwareVersion: APP.version,
-        fileSize: APP.fileSize,
-        downloadUrl: DOWNLOAD_APK_URL,
-        aggregateRating: {
-          "@type": "AggregateRating",
-          ratingValue: APP.ratingValue,
-          bestRating: "5",
-          ratingCount: APP.ratingCount,
-        },
-        offers: {
-          "@type": "Offer",
-          price: "0",
-          priceCurrency: "USD",
-        },
-        description: t("intro", appVars),
-      },
-      {
         "@type": "HowTo",
         name: t("installTitle"),
         description: t("installTitle"),
         totalTime: "PT10M",
-        estimatedCost: { "@type": "MonetaryAmount", currency: "USD", value: "0" },
+        estimatedCost: { "@type": "MonetaryAmount", currency: "INR", value: "0" },
         step: installSteps.map((text, i) => ({
           "@type": "HowToStep",
           position: i + 1,
@@ -144,11 +109,11 @@ export default async function DownloadMagicBrawlPage({ params }: PageProps) {
       />
 
       <article className="min-h-screen bg-primary py-12 px-4">
-        <div className="container mx-auto max-w-4xl">
+        <div className="container mx-auto max-w-6xl">
           <Breadcrumbs
             items={[
               { label: tc("breadcrumbsHome"), href: "/" },
-              { label: tn("download") },
+              { label: tn("oneB") },
             ]}
           />
 
@@ -171,29 +136,30 @@ export default async function DownloadMagicBrawlPage({ params }: PageProps) {
               <span className="text-ink font-semibold">{APP.ratingCountDisplay}</span>{" "}
               {tc("ratings")}
               <span className="mx-2 text-slate-400">·</span>
-              {tc("freeAndroidGame")}
+              {tc("portalBadge")}
             </div>
           </div>
 
-          <div className="flex justify-center mb-10">
+          <div className="mb-10 -mx-2 sm:mx-0 overflow-x-auto">
             <Image
-              src="/magic-brawl.webp"
-              alt={t("h1")}
+              src="/ROR1b-Report.webp"
+              alt="Meebhoomi AP 1B Record of Rights sample report"
               title={t("h1")}
-              width={240}
-              height={240}
-              className="object-contain drop-shadow-xl w-[240px] h-[240px]"
+              width={1200}
+              height={700}
+              className="object-contain drop-shadow-xl w-full min-w-[640px] sm:min-w-0 h-auto rounded-2xl border border-slate-200 bg-white"
               priority
+              sizes="(max-width: 768px) 100vw, 896px"
             />
           </div>
 
           <section
-            id="apk-download"
+            id="portal-cta"
             className="bg-secondary rounded-2xl p-8 mb-10 text-center border border-sky/40"
           >
             <h2 className="text-2xl md:text-3xl font-bold text-accent mb-4">{t("ctaTitle")}</h2>
             <p className="text-muted mb-6 max-w-xl mx-auto">{t("ctaText")}</p>
-            <DownloadButton href="/" />
+            <DownloadButton label={tn("openPortal")} />
             <p className="text-slate-500 text-sm mt-4">
               {APP.packageId} · {APP.os} · {APP.price}
             </p>
@@ -214,7 +180,7 @@ export default async function DownloadMagicBrawlPage({ params }: PageProps) {
                     [th("table.price"), APP.price],
                     [
                       th("table.rating"),
-                      `${APP.ratingValue} / 5 · ${APP.ratingCountDisplay} ${tc("ratings")} · ${tc("freeAndroidGame")}`,
+                      `${APP.ratingValue} / 5 · ${APP.ratingCountDisplay} ${tc("ratings")} · ${tc("portalBadge")}`,
                     ],
                   ].map(([label, value], i) => (
                     <tr key={label} className={i % 2 === 0 ? "bg-secondary/50" : "bg-white"}>
@@ -235,13 +201,13 @@ export default async function DownloadMagicBrawlPage({ params }: PageProps) {
               ))}
             </ol>
             <p className="text-slate-500 text-sm mt-6">
-              <Link href="/magic-brawl-pc" className="text-accent hover:underline">
-                {tn("pc")}
+              <Link href="/village-map" className="text-accent hover:underline">
+                {tn("villageMap")}
               </Link>
             </p>
           </section>
 
-          <section id="ios-install" className="bg-white rounded-2xl p-8 mb-10 border border-slate-200 shadow-sm">
+          <section id="related-adangal" className="bg-white rounded-2xl p-8 mb-10 border border-slate-200 shadow-sm">
             <h2 className="text-2xl md:text-3xl font-bold text-accent mb-6">{t("iosTitle")}</h2>
             <div className="space-y-4 text-muted leading-relaxed">
               <p>{t("iosIntro")}</p>
@@ -251,8 +217,8 @@ export default async function DownloadMagicBrawlPage({ params }: PageProps) {
                 ))}
               </ul>
               <p>
-                <Link href="/magic-brawl-pc" className="text-accent hover:underline">
-                  {tn("pc")}
+                <Link href="/village-map" className="text-accent hover:underline">
+                  {tn("villageMap")}
                 </Link>
               </p>
             </div>
@@ -265,7 +231,7 @@ export default async function DownloadMagicBrawlPage({ params }: PageProps) {
 
           <section className="bg-white rounded-2xl p-8 mb-4 text-center border border-slate-200 shadow-sm">
             <h2 className="text-2xl font-bold text-accent mb-4">{t("againTitle")}</h2>
-            <DownloadButton href="/" />
+            <DownloadButton label={tn("openPortal")} />
           </section>
         </div>
       </article>

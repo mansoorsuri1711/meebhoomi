@@ -5,7 +5,8 @@ import { useTranslations } from 'next-intl';
 import { usePathname } from '@/i18n/navigation';
 import { Link } from '@/i18n/navigation';
 import MobileNavigation from './MobileNavigation';
-import { DOWNLOAD_APK_URL, SITE_NAME } from '@/lib/site';
+import LanguageSwitcher from './LanguageSwitcher';
+import { OFFICIAL_PORTAL_URL, SITE_NAME } from '@/lib/site';
 
 export default function Header() {
   const t = useTranslations('Nav');
@@ -13,12 +14,13 @@ export default function Header() {
 
   const navLinks = [
     { href: '/' as const, label: t('home') },
-    { href: '/magic-brawl-apk-indir' as const, label: t('download') },
-    { href: '/magic-brawl-ios-indir' as const, label: t('ios') },
-    { href: '/magic-brawl-pc' as const, label: t('pc') },
+    { href: '/meebhoomi-1b' as const, label: t('oneB') },
+    { href: '/meebhoomi-adangal' as const, label: t('adangal') },
+    { href: '/village-map' as const, label: t('villageMap') },
+    { href: '/webland-ap' as const, label: t('webland'), xlOnly: true },
+    { href: '/bhu-naksha-ap' as const, label: t('bhuNaksha'), xlOnly: true },
     { href: '/blog' as const, label: t('blog') },
-    { href: '/hakkimizda' as const, label: t('about') },
-    { href: '/iletisim' as const, label: t('contact') },
+    { href: '/about' as const, label: t('about') },
   ];
 
   const isActive = (href: string) => {
@@ -35,8 +37,8 @@ export default function Header() {
               <Link href="/" className="flex shrink-0 items-center gap-2.5">
                 <span className="relative flex h-9 w-9 items-center justify-center overflow-hidden rounded-full bg-secondary ring-1 ring-slate-200 sm:h-10 sm:w-10">
                   <Image
-                    src="/magic-brawl.webp"
-                    alt={`${SITE_NAME} Logo`}
+                    src="/meebhoomi-ap.webp"
+                    alt={`${SITE_NAME} AP logo`}
                     width={40}
                     height={40}
                     className="object-contain w-8 h-8 sm:w-9 sm:h-9"
@@ -45,16 +47,16 @@ export default function Header() {
                   />
                 </span>
                 <span className="font-display text-ink text-lg sm:text-xl font-bold tracking-tight whitespace-nowrap">
-                  <span className="text-accent">Magic</span> Brawl
+                  <span className="text-accent">Mee</span>bhoomi
                 </span>
               </Link>
 
               <nav className="hidden lg:flex items-center gap-1">
-                {navLinks.map(({ href, label }) => (
+                {navLinks.map(({ href, label, xlOnly }) => (
                   <Link
                     key={href}
                     href={href}
-                    className={`rounded-full px-3 py-1.5 text-sm font-medium transition-colors whitespace-nowrap ${
+                    className={`${xlOnly ? 'hidden xl:inline-block' : ''} rounded-full px-3 py-1.5 text-sm font-medium transition-colors whitespace-nowrap ${
                       isActive(href)
                         ? 'bg-slate-100 text-ink font-semibold'
                         : 'text-slate-500 hover:bg-slate-50 hover:text-ink'
@@ -66,13 +68,16 @@ export default function Header() {
               </nav>
             </div>
 
-            <div className="flex shrink-0 items-center gap-2">
+            <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
+              <LanguageSwitcher />
               <a
-                href={DOWNLOAD_APK_URL}
-                aria-label={t('downloadNow')}
-                className="hidden sm:inline-flex items-center justify-center rounded-full bg-accent px-4 py-2 md:px-5 md:py-2.5 text-sm font-semibold text-white shadow-sm transition-all hover:brightness-95 hover:shadow-md whitespace-nowrap"
+                href={OFFICIAL_PORTAL_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={t('openPortal')}
+                className="hidden md:inline-flex items-center justify-center rounded-full bg-accent px-4 py-2 md:px-5 md:py-2.5 text-sm font-semibold text-white shadow-sm transition-all hover:brightness-95 hover:shadow-md whitespace-nowrap"
               >
-                {t('downloadNow')}
+                {t('openPortal')}
               </a>
               <div className="lg:hidden">
                 <MobileNavigation />
@@ -81,8 +86,7 @@ export default function Header() {
           </div>
         </header>
       </div>
-      {/* Spacer for floating pill header (top inset + bar height) */}
-      <div className="h-[5.25rem] sm:h-[5.5rem]" aria-hidden="true" />
+      <div className="h-[72px] sm:h-[80px]" aria-hidden="true" />
     </>
   );
 }

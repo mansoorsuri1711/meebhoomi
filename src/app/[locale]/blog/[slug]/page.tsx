@@ -122,7 +122,7 @@ export default async function BlogPostPage({ params }: PageProps) {
           name: SITE_NAME,
           logo: {
             "@type": "ImageObject",
-            url: `${SITE_ORIGIN}/magic-brawl.webp`,
+            url: `${SITE_ORIGIN}/meebhoomi-ap.webp`,
           },
         },
         image: {
@@ -163,7 +163,7 @@ export default async function BlogPostPage({ params }: PageProps) {
           items={[
             { label: tn("home"), href: "/" },
             { label: tn("blog"), href: "/blog" },
-            { label: title, href: `/blog/${post.slug}` as "/blog/magic-brawl-guvenli-mi" },
+            { label: title, href: `/blog/${post.slug}` as "/blog/how-to-check-land-details-in-ap" },
           ]}
         />
 
@@ -221,11 +221,11 @@ export default async function BlogPostPage({ params }: PageProps) {
         )}
 
         <p className="mt-10 text-muted">
-          <Link href="/magic-brawl-apk-indir" className="text-accent hover:underline font-semibold">
+          <Link href="/meebhoomi-1b" className="text-accent hover:underline font-semibold">
             {tn("download")}
           </Link>
           {" · "}
-          <Link href="/magic-brawl-ios-indir" className="text-accent hover:underline font-semibold">
+          <Link href="/meebhoomi-adangal" className="text-accent hover:underline font-semibold">
             {tn("ios")}
           </Link>
           {" · "}
@@ -240,7 +240,7 @@ export default async function BlogPostPage({ params }: PageProps) {
             {related.map((item) => (
               <li key={item.slug}>
                 <Link
-                  href={`/blog/${item.slug}` as "/blog/magic-brawl-guvenli-mi"}
+                  href={`/blog/${item.slug}` as "/blog/how-to-check-land-details-in-ap"}
                   className="text-ink hover:text-accent font-medium"
                 >
                   {blogCopy(item.title, locale)}

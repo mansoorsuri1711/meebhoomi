@@ -37,7 +37,7 @@ export default async function NotFound() {
           >
             {t("home")}
           </Link>
-          <Link href="/magic-brawl-apk-indir" className="text-accent hover:underline font-semibold">
+          <Link href="/meebhoomi-1b" className="text-accent hover:underline font-semibold">
             {tn("download")}
           </Link>
         </div>
@@ -49,7 +49,7 @@ export default async function NotFound() {
         <h1 className="text-4xl md:text-6xl font-bold mb-6 text-accent">404</h1>
         <h2 className="text-2xl md:text-3xl font-bold mb-4 text-ink">Sayfa Bulunamadı</h2>
         <p className="text-lg mb-8 text-muted max-w-lg mx-auto">
-          Aradığınız sayfa taşınmış veya silinmiş olabilir. Magic Brawl ana sayfasına dönebilirsiniz.
+          Aradığınız sayfa taşınmış veya silinmiş olabilir. Meebhoomi ana sayfasına dönebilirsiniz.
         </p>
         <Link
           href="/"

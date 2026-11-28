@@ -1,27 +1,29 @@
 {
-  "name": "Magic Brawl",
-  "short_name": "Magic Brawl",
-  "description": "Magic Brawl APK indir – Brawl Stars özel sunucu, sınırsız elmas, Sezon 23 Starr Toon Studios. Android, iOS ve PC rehberleri.",
+  "name": "Meebhoomi AP",
+  "short_name": "Meebhoomi",
+  "description": "Meebhoomi AP land records guide — check 1B, Adangal, village maps, Aadhaar linking and e-passbook for Andhra Pradesh.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#FFFFFF",
   "theme_color": "#0088E8",
+  "lang": "en-IN",
   "icons": [
     {
       "src": "/favicon.ico",
-      "sizes": "16x16 32x32 48x48 256x256",
+      "sizes": "16x16 32x32 48x48",
       "type": "image/x-icon"
     },
     {
-      "src": "/magic-brawl.ico",
-      "sizes": "256x256",
-      "type": "image/x-icon"
-    },
-    {
-      "src": "/magic-brawl.webp",
+      "src": "/meebhoomi-ap-icon.webp",
       "sizes": "512x512",
       "type": "image/webp",
       "purpose": "any maskable"
+    },
+    {
+      "src": "/meebhoomi-ap.webp",
+      "sizes": "512x512",
+      "type": "image/webp",
+      "purpose": "any"
     }
   ]
 }

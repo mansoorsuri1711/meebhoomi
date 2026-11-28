@@ -12,14 +12,14 @@ type PageProps = { params: Promise<{ locale: string }> };
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const locale = requireLocale((await params).locale);
   const t = await getTranslations({ locale, namespace: "Meta" });
-  const url = localeUrl(locale, "/hakkimizda");
+  const url = localeUrl(locale, "/about");
 
   return {
     title: t("aboutTitle"),
     description: t("aboutDescription"),
     alternates: {
       canonical: url,
-      languages: hreflangLanguages("/hakkimizda"),
+      languages: hreflangLanguages("/about"),
     },
     openGraph: {
       title: t("aboutTitle"),
@@ -60,7 +60,7 @@ export default async function AboutPage({ params }: PageProps) {
               <Link href="/" className="block">
                 <div className="relative w-[240px] h-[240px] rounded-lg overflow-hidden bg-secondary">
                   <Image
-                    src="/magic-brawl.webp"
+                    src="/meebhoomi-ap.webp"
                     alt={SITE_NAME}
                     title={t("h1")}
                     width={240}
@@ -94,7 +94,7 @@ export default async function AboutPage({ params }: PageProps) {
               {SUPPORT_EMAIL}
             </a>{" "}
             ·{" "}
-            <Link href="/iletisim" className="text-accent hover:underline">
+            <Link href="/contact" className="text-accent hover:underline">
               {tn("contact")}
             </Link>
           </p>

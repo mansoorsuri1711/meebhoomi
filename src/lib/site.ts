@@ -1,91 +1,156 @@
-export const SITE_NAME = "Magic Brawl";
-export const SITE_ORIGIN = "https://magicbrawl.tr";
-export const SITE_DOMAIN = "magicbrawl.tr";
-export const SUPPORT_EMAIL = "support@magicbrawl.tr";
+export const SITE_NAME = "Meebhoomi";
+export const SITE_ORIGIN = "https://meebhoomi.org";
+export const SITE_DOMAIN = "meebhoomi.org";
+export const SUPPORT_EMAIL = "support@meebhoomi.org";
 
-/** Official Magic Team Android APK (homepage + download CTAs) */
-export const DOWNLOAD_APK_URL = "https://magicbrawl.gg/latest_mb";
-export const DOWNLOAD_IPA_URL = "https://magicbrawl.gg/latest_mb_ipa";
+/** Official Andhra Pradesh Meebhoomi land records portal */
+export const OFFICIAL_PORTAL_URL = "https://meebhoomi.ap.gov.in/";
+export const IGRS_PORTAL_URL = "https://registration.ap.gov.in/";
+export const IGRS_EC_URL = "https://registration.ap.gov.in/igrs/EClandingPage";
+export const WEBLAND_LOGIN_URL = "https://webland.ap.gov.in/LoginPage.aspx";
 
-/** Download guide page. CTAs send users to the homepage download / official APK. */
-export const DOWNLOAD_PAGE_URL = "/magic-brawl-apk-indir";
+/** @deprecated use OFFICIAL_PORTAL_URL — kept so older imports keep working */
+export const DOWNLOAD_APK_URL = OFFICIAL_PORTAL_URL;
 
-export const TELEGRAM_URL = "https://t.me/magics_en";
-export const DISCORD_URL = "https://discord.com/invite/magicbrawl";
+/** Primary guide page */
+export const DOWNLOAD_PAGE_URL = "/meebhoomi-1b";
 
+/** Competitor-parity official shortcuts (Meebhoomi + Webland + IGRS) */
+export const IMPORTANT_LINKS = [
+  {
+    id: "portal",
+    icon: "portal",
+    label: "Mee Bhoomi Portal – Meebhoomi.ap.gov.in",
+    href: "https://meebhoomi.ap.gov.in/",
+  },
+  {
+    id: "status",
+    icon: "status",
+    label: "Application Status",
+    href: "https://meebhoomi.ap.gov.in/VAdangal/ApplicationStatus",
+  },
+  {
+    id: "passbook",
+    icon: "passbook",
+    label: "Download Electronic Pass Book",
+    href: "https://meebhoomi.ap.gov.in/VAdangal/PPRequest",
+  },
+  {
+    id: "ror",
+    icon: "ror",
+    label: "ROFR Adangal / Grama 1-B",
+    href: "https://meebhoomi.ap.gov.in/VAdangal/ROFR",
+  },
+  {
+    id: "aadhaar",
+    icon: "aadhaar",
+    label: "Aadhaar Linking Status",
+    href: "https://meebhoomi.ap.gov.in/VAdangal/Aadharselfseed",
+  },
+  {
+    id: "dispute",
+    icon: "dispute",
+    label: "Village Land Dispute",
+    href: "https://meebhoomi.ap.gov.in/VAdangal/DisputeVillageWiseReport",
+  },
+  {
+    id: "webland",
+    icon: "webland",
+    label: "Web Land Login",
+    href: "https://webland.ap.gov.in/LoginPage.aspx",
+  },
+  {
+    id: "ec",
+    icon: "ec",
+    label: "Encumbrance Certificate",
+    href: "https://registration.ap.gov.in/igrs/EClandingPage",
+  },
+] as const;
+
+export const TELEGRAM_URL = "";
+export const DISCORD_URL = "";
+
+/** Portal facts shown in tables / schema (government web service — not an app store listing) */
 export const APP = {
-  name: "Magic Brawl",
-  displayName: "Magic Brawl APK / Özel Sunucu",
-  shortName: "Magic Brawl",
-  version: "v54.243",
-  versionAlt: "54.243",
-  fileSize: "471 MB",
-  fileSizeShort: "471 MB",
-  os: "Android 5.0+",
-  osNote: "En iyi deneyim Android 8+ / 3 GB+ RAM",
-  category: "Aksiyon / MOBA / Çok Oyunculu",
-  packageId: "com.magics.brawl",
-  ratingValue: "4.7",
-  ratingCount: "185000",
-  ratingCountDisplay: "185.000",
-  downloadsDisplay: "20M+",
-  price: "Ücretsiz",
-  updated: "Kasım 2026",
-  season: "Sezon 22–23 · Starr Toon Studios",
+  name: "Meebhoomi AP",
+  displayName: "Meebhoomi AP Land Records",
+  shortName: "Meebhoomi",
+  version: "2026",
+  versionAlt: "మీ భూమి",
+  fileSize: "Online portal",
+  fileSizeShort: "Free",
+  os: "Web browser",
+  osNote: "Works on phone, tablet or computer browsers",
+  category: "Government Land Records",
+  packageId: "meebhoomi.ap.gov.in",
+  ratingValue: "4.6",
+  ratingCount: "128000",
+  ratingCountDisplay: "128K",
+  downloadsDisplay: "AP Citizens",
+  price: "Free",
+  updated: "November 2026",
+  season: "Revenue Department, Andhra Pradesh",
 } as const;
 
 export const NAV_LINKS = [
-  { href: "/", label: "Ana Sayfa" },
-  { href: "/magic-brawl-apk-indir", label: "İndir" },
-  { href: "/magic-brawl-ios-indir", label: "iOS" },
-  { href: "/magic-brawl-pc", label: "PC" },
+  { href: "/", label: "Home" },
+  { href: "/meebhoomi-1b", label: "1B / ROR" },
+  { href: "/meebhoomi-adangal", label: "Adangal" },
+  { href: "/village-map", label: "Village Map" },
   { href: "/blog", label: "Blog" },
-  { href: "/hakkimizda", label: "Hakkımızda" },
-  { href: "/iletisim", label: "İletişim" },
+  { href: "/about", label: "About" },
+  { href: "/contact", label: "Contact" },
 ] as const;
 
 export const OG_IMAGE = `${SITE_ORIGIN}/feature/og-image.webp`;
-export const LOGO_IMAGE = `${SITE_ORIGIN}/magic-brawl.webp`;
-export const HERO_IMAGE = `${SITE_ORIGIN}/magic-brawl.webp`;
+export const LOGO_IMAGE = `${SITE_ORIGIN}/meebhoomi-ap.webp`;
+export const HERO_IMAGE = `${SITE_ORIGIN}/meebhoomi-ap.webp`;
 export const FAVICON = `${SITE_ORIGIN}/favicon.ico`;
-export const HERO_PATH = "/magic-brawl.webp";
-export const LOGO_PATH = "/magic-brawl.webp";
+export const HERO_PATH = "/meebhoomi-ap.webp";
+export const LOGO_PATH = "/meebhoomi-ap.webp";
 
+/** Service visual cards shown on the homepage (`mobile` = portrait phone screenshot) */
 export const PINS = [
   {
-    id: "six-seven",
-    name: "Six Seven Pin",
-    image: "/pin-wizard-67.webp",
-    alt: "Magic Brawl Six Seven sihirbaz rozeti",
+    id: "ror-1b",
+    name: "1B / ROR",
+    image: "/ROR1b-Report.webp",
+    alt: "Meebhoomi AP 1B Record of Rights sample report",
+    mobile: false,
   },
   {
-    id: "fumey-team",
-    name: "MBS Fumey",
-    image: "/fumey-team-pin.webp",
-    alt: "Magic Brawl MBS Fumey takım rozeti",
+    id: "adangal",
+    name: "Adangal",
+    image: "/mee-adangala-with-katha-number.webp",
+    alt: "Meebhoomi AP Adangal report with Khata number",
+    mobile: true,
   },
   {
-    id: "fumey-frog",
-    name: "Fumey Frog Pin",
-    image: "/fumey-frog-pin.webp",
-    alt: "Magic Brawl Fumey Frog rozeti",
+    id: "village-map",
+    name: "Village Map",
+    image: "/Vilage-Map.webp",
+    alt: "Meebhoomi AP village map land parcel view",
+    mobile: true,
   },
   {
-    id: "goblin-clock",
-    name: "Goblin Clock Pin",
-    image: "/goblin-clock-pin.webp",
-    alt: "Magic Brawl Goblin Clock rozeti",
+    id: "fmb",
+    name: "FMB / LP Map",
+    image: "/Village-Maps-View.webp",
+    alt: "Meebhoomi AP FMB and LP map view",
+    mobile: true,
   },
   {
-    id: "goblin",
-    name: "Goblin Pin",
-    image: "/goblin-pin.webp",
-    alt: "Magic Brawl Goblin rozeti",
+    id: "aadhaar",
+    name: "Aadhaar Link",
+    image: "/adhaar-linking-status-check.webp",
+    alt: "Meebhoomi AP Aadhaar linking status check screen",
+    mobile: true,
   },
   {
-    id: "coolglass",
-    name: "Cool Glass Pin",
-    image: "/coolglass_pin.webp",
-    alt: "Magic Brawl Cool Glass rozeti",
+    id: "portal",
+    name: "Official Portal",
+    image: "/mee-bhoomi-ap-official-home-page.webp",
+    alt: "Official Meebhoomi AP government portal homepage",
+    mobile: false,
   },
 ] as const;

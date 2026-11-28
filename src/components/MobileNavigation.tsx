@@ -6,16 +6,19 @@ import Image from 'next/image';
 import { useTranslations } from 'next-intl';
 import { Link, usePathname } from '@/i18n/navigation';
 import { useMobileMenu } from './MobileMenuProvider';
-import { APP, DOWNLOAD_APK_URL, SITE_NAME } from '@/lib/site';
+import LanguageSwitcher from './LanguageSwitcher';
+import { APP, OFFICIAL_PORTAL_URL, SITE_NAME } from '@/lib/site';
 
 type NavHref =
   | '/'
-  | '/magic-brawl-apk-indir'
-  | '/magic-brawl-ios-indir'
-  | '/magic-brawl-pc'
+  | '/meebhoomi-1b'
+  | '/meebhoomi-adangal'
+  | '/village-map'
+  | '/webland-ap'
+  | '/bhu-naksha-ap'
   | '/blog'
-  | '/hakkimizda'
-  | '/iletisim';
+  | '/about'
+  | '/contact';
 
 type NavItem = {
   href: NavHref;
@@ -78,11 +81,11 @@ export default function MobileNavigation() {
             ),
           },
           {
-            href: '/magic-brawl-apk-indir',
-            label: t('download'),
+            href: '/meebhoomi-1b',
+            label: t('oneB'),
             icon: (
               <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-5 h-5">
-                <path strokeLinecap="round" strokeLinejoin="round" d="M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3" />
+                <path strokeLinecap="round" strokeLinejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z" />
               </svg>
             ),
           },
@@ -101,8 +104,17 @@ export default function MobileNavigation() {
         title: t('guides'),
         items: [
           {
-            href: '/magic-brawl-ios-indir',
-            label: t('ios'),
+            href: '/meebhoomi-adangal',
+            label: t('adangal'),
+            icon: (
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-5 h-5">
+                <path strokeLinecap="round" strokeLinejoin="round" d="M9 12h3.75M9 15h3.75M9 18h3.75m3 .75H18a2.25 2.25 0 0 0 2.25-2.25V6.108c0-1.135-.845-2.098-1.976-2.192a48.424 48.424 0 0 0-1.123-.08m-5.801 0c-.065.21-.1.433-.1.664 0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75 2.25 2.25 0 0 0-.1-.664m-5.8 0A2.251 2.251 0 0 1 13.5 2.25H15c1.012 0 1.867.668 2.15 1.586m-5.8 0c-.376.023-.75.05-1.124.08C9.095 4.01 8.25 4.973 8.25 6.108V8.25m0 0 3 3m-3-3-3 3" />
+              </svg>
+            ),
+          },
+          {
+            href: '/village-map',
+            label: t('villageMap'),
             icon: (
               <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-5 h-5">
                 <path strokeLinecap="round" strokeLinejoin="round" d="M10.5 1.5H8.25A2.25 2.25 0 0 0 6 3.75v16.5a2.25 2.25 0 0 0 2.25 2.25h7.5A2.25 2.25 0 0 0 18 20.25V3.75a2.25 2.25 0 0 0-2.25-2.25H13.5m-3 0V3h3V1.5m-3 0h3m-3 18.75h3" />
@@ -110,16 +122,25 @@ export default function MobileNavigation() {
             ),
           },
           {
-            href: '/magic-brawl-pc',
-            label: t('pc'),
+            href: '/webland-ap',
+            label: t('webland'),
             icon: (
               <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-5 h-5">
-                <path strokeLinecap="round" strokeLinejoin="round" d="M9 17.25v1.007a3 3 0 0 1-.879 2.122L7.5 21h9l-.621-.621A3 3 0 0 1 15 18.257V17.25m6-12V15a2.25 2.25 0 0 1-2.25 2.25H5.25A2.25 2.25 0 0 1 3 15V5.25m18 0A2.25 2.25 0 0 0 18.75 3H5.25A2.25 2.25 0 0 0 3 5.25m18 0V12a2.25 2.25 0 0 1-2.25 2.25H5.25A2.25 2.25 0 0 1 3 12V5.25" />
+                <path strokeLinecap="round" strokeLinejoin="round" d="M16.5 10.5V6.75a4.5 4.5 0 1 0-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 0 0 2.25-2.25v-6.75a2.25 2.25 0 0 0-2.25-2.25H6.75a2.25 2.25 0 0 0-2.25 2.25v6.75a2.25 2.25 0 0 0 2.25 2.25Z" />
               </svg>
             ),
           },
           {
-            href: '/magic-brawl-apk-indir',
+            href: '/bhu-naksha-ap',
+            label: t('bhuNaksha'),
+            icon: (
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-5 h-5">
+                <path strokeLinecap="round" strokeLinejoin="round" d="M9 6.75V15m6-6v8.25m.503 3.498 4.875-2.437c.381-.19.622-.58.622-1.006V4.82c0-.836-.88-1.38-1.628-1.006l-3.869 1.934c-.317.159-.69.159-1.006 0L9.503 3.252a1.125 1.125 0 0 0-1.006 0L3.622 5.689C3.24 5.88 3 6.27 3 6.695V19.18c0 .836.88 1.38 1.628 1.006l3.869-1.934c.317-.159.69-.159 1.006 0l4.994 2.497c.317.158.69.158 1.006 0Z" />
+              </svg>
+            ),
+          },
+          {
+            href: '/meebhoomi-1b',
             label: t('installGuide'),
             icon: (
               <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-5 h-5">
@@ -133,7 +154,7 @@ export default function MobileNavigation() {
         title: t('info'),
         items: [
           {
-            href: '/hakkimizda',
+            href: '/about',
             label: t('about'),
             icon: (
               <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-5 h-5">
@@ -142,7 +163,7 @@ export default function MobileNavigation() {
             ),
           },
           {
-            href: '/iletisim',
+            href: '/contact',
             label: t('contact'),
             icon: (
               <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-5 h-5">
@@ -200,33 +221,36 @@ export default function MobileNavigation() {
       <div className="flex justify-between items-center px-5 py-4 border-b border-slate-200">
         <Link href="/" className="flex items-center gap-3" onClick={closeMenu}>
           <Image
-            src="/magic-brawl.webp"
-            alt={`${SITE_NAME} Logo`}
+            src="/meebhoomi-ap.webp"
+            alt={`${SITE_NAME} AP logo`}
             width={36}
             height={36}
             className="object-contain w-9 h-9 flex-shrink-0 rounded-lg"
             priority
           />
           <span className="font-display text-ink text-lg font-bold tracking-tight">
-            <span className="text-accent">Magic</span> Brawl
+            <span className="text-accent">Mee</span>bhoomi
           </span>
         </Link>
-        <button
-          onClick={closeMenu}
-          className="flex items-center justify-center w-10 h-10 rounded-full bg-secondary text-ink hover:bg-slate-200 transition-colors"
-          aria-label="Close menu"
-        >
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            fill="none"
-            viewBox="0 0 24 24"
-            stroke="currentColor"
-            className="w-5 h-5"
-            aria-hidden="true"
+        <div className="flex items-center gap-2">
+          <LanguageSwitcher />
+          <button
+            onClick={closeMenu}
+            className="flex items-center justify-center w-10 h-10 rounded-full bg-secondary text-ink hover:bg-slate-200 transition-colors"
+            aria-label="Close menu"
           >
-            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
-          </svg>
-        </button>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              className="w-5 h-5"
+              aria-hidden="true"
+            >
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
       </div>
 
       <div className="relative flex-1 overflow-y-auto">
@@ -271,20 +295,17 @@ export default function MobileNavigation() {
 
       <div className="px-5 pt-4 pb-8 border-t border-slate-200 flex flex-col items-center">
         <a
-          href={DOWNLOAD_APK_URL}
+          href={OFFICIAL_PORTAL_URL}
+          target="_blank"
+          rel="noopener noreferrer"
           onClick={closeMenu}
-          aria-label={t('downloadNow')}
-          className="download-btn inline-flex items-center px-8 py-4 text-ink font-semibold text-lg rounded-full border-2 border-sky bg-white hover:bg-sky/10 shadow-sm transition-all group"
+          aria-label={t('openPortal')}
+          className="inline-flex items-center justify-center px-8 py-4 text-ink font-semibold text-lg rounded-full border-2 border-accent bg-white hover:bg-accent/10 shadow-sm transition-all"
         >
-          <span>{t('downloadNow')}</span>
-          <div className="download-icon ml-3 bg-[#f97316] text-white rounded-full p-2 group-hover:scale-110 transition-transform">
-            <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
-            </svg>
-          </div>
+          {t('openPortal')}
         </a>
         <p className="text-center text-slate-500 text-xs mt-3">
-          {APP.fileSizeShort} · {APP.os} · {APP.version}
+          {APP.price} · {APP.os} · {APP.versionAlt}
         </p>
       </div>
     </div>

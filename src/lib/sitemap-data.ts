@@ -1,3 +1,5 @@
+import { defaultLocale, locales } from "@/i18n/config";
+import { localeUrl } from "@/lib/i18n-format";
 import { SITE_ORIGIN } from "./site";
 import { BLOG_POSTS } from "./blog-posts";
 
@@ -21,63 +23,89 @@ const BASE_PAGES: BasePage[] = [
     priority: 1.0,
     images: [
       {
-        loc: `${SITE_ORIGIN}/magic-brawl.webp`,
-        title: "Magic Brawl Logo",
-        caption: "Magic Brawl özel sunucu uygulaması logosu",
+        loc: `${SITE_ORIGIN}/meebhoomi-ap.webp`,
+        title: "Meebhoomi AP Logo",
+        caption: "Meebhoomi AP Andhra Pradesh land records guide",
       },
       {
-        loc: `${SITE_ORIGIN}/pin-wizard-67.webp`,
-        title: "Magic Brawl Six Seven Pin",
-        caption: "Magic Brawl ücretsiz Six Seven sihirbaz rozeti",
+        loc: `${SITE_ORIGIN}/mee-bhoomi-ap-official-home-page.webp`,
+        title: "Official Meebhoomi Portal",
+        caption: "Official Meebhoomi AP government portal homepage screenshot",
       },
       {
-        loc: `${SITE_ORIGIN}/fumey-team-pin.webp`,
-        title: "Magic Brawl Fumey Takım Rozeti",
-        caption: "MBS Fumey ücretsiz pin — Magic Brawl",
+        loc: `${SITE_ORIGIN}/ROR1b-Report.webp`,
+        title: "Meebhoomi 1B ROR Report",
+        caption: "Sample Meebhoomi AP 1B Record of Rights report",
       },
       {
         loc: `${SITE_ORIGIN}/feature/og-image.webp`,
-        title: "Magic Brawl OG Görseli",
-        caption: "magicbrawl.tr paylaşım görseli",
+        title: "Meebhoomi OG Image",
+        caption: "meebhoomi.org social sharing image",
       },
     ],
   },
   {
-    path: "/magic-brawl-apk-indir",
+    path: "/meebhoomi-1b",
     lastMod: today(),
     changeFreq: "weekly",
     priority: 0.95,
     images: [
       {
-        loc: `${SITE_ORIGIN}/magic-brawl.webp`,
-        title: "Magic Brawl APK İndir",
-        caption: "Magic Brawl Android APK indirme rehberi",
+        loc: `${SITE_ORIGIN}/ROR1b-Report.webp`,
+        title: "Meebhoomi AP 1B Guide",
+        caption: "How to check Meebhoomi 1B ROR land ownership records",
       },
     ],
   },
   {
-    path: "/magic-brawl-ios-indir",
+    path: "/meebhoomi-adangal",
     lastMod: today(),
     changeFreq: "weekly",
     priority: 0.92,
     images: [
       {
-        loc: `${SITE_ORIGIN}/magic-brawl.webp`,
-        title: "Magic Brawl iOS IPA",
-        caption: "Magic Brawl iPhone IPA yükleme rehberi",
+        loc: `${SITE_ORIGIN}/mee-adangala-with-katha-number.webp`,
+        title: "Meebhoomi Adangal Guide",
+        caption: "How to check Meebhoomi AP Adangal with Khata number",
       },
     ],
   },
   {
-    path: "/magic-brawl-pc",
+    path: "/village-map",
     lastMod: today(),
     changeFreq: "weekly",
     priority: 0.9,
     images: [
       {
-        loc: `${SITE_ORIGIN}/coolglass_pin.webp`,
-        title: "Magic Brawl PC",
-        caption: "Magic Brawl PC emülatör rehberi",
+        loc: `${SITE_ORIGIN}/Vilage-Map.webp`,
+        title: "Meebhoomi Village Map / FMB",
+        caption: "Meebhoomi AP village map and FMB guide",
+      },
+    ],
+  },
+  {
+    path: "/webland-ap",
+    lastMod: today(),
+    changeFreq: "weekly",
+    priority: 0.88,
+    images: [
+      {
+        loc: `${SITE_ORIGIN}/meebhoomi.ap_.gov_.in_.webp`,
+        title: "Webland AP Guide",
+        caption: "Webland AP revenue backend versus public Meebhoomi portal",
+      },
+    ],
+  },
+  {
+    path: "/bhu-naksha-ap",
+    lastMod: today(),
+    changeFreq: "weekly",
+    priority: 0.88,
+    images: [
+      {
+        loc: `${SITE_ORIGIN}/Vilage-Map.webp`,
+        title: "Bhu Naksha AP Guide",
+        caption: "Bhu Naksha AP cadastral map and FMB on Meebhoomi",
       },
     ],
   },
@@ -95,41 +123,53 @@ const BASE_PAGES: BasePage[] = [
     images: [
       {
         loc: `${SITE_ORIGIN}${post.image}`,
-        title: post.title.tr,
-        caption: post.excerpt.tr,
+        title: post.title.en,
+        caption: post.excerpt.en,
       },
     ],
   })),
   {
-    path: "/hakkimizda",
+    path: "/about",
     lastMod: today(),
     changeFreq: "monthly",
     priority: 0.7,
   },
   {
-    path: "/iletisim",
+    path: "/contact",
     lastMod: today(),
     changeFreq: "monthly",
     priority: 0.6,
   },
   {
-    path: "/gizlilik-politikasi",
+    path: "/privacy-policy",
     lastMod: today(),
     changeFreq: "yearly",
     priority: 0.4,
   },
   {
-    path: "/sorumluluk-reddi",
+    path: "/disclaimer",
     lastMod: today(),
     changeFreq: "yearly",
     priority: 0.4,
   },
 ];
 
-/** Turkish-only: one URL set, no locale prefixes. */
-export const SITEMAP_PAGES: SitemapPage[] = BASE_PAGES.map((page) => ({
-  ...page,
-}));
+/** English + Hindi URL set (Hindi prefixed with /hi). */
+export const SITEMAP_PAGES: SitemapPage[] = locales.flatMap((locale) =>
+  BASE_PAGES.map((page) => {
+    const absolute = localeUrl(locale, page.path);
+    const path = absolute.replace(SITE_ORIGIN, "") || "/";
+    return {
+      ...page,
+      path,
+      // Slightly lower priority for non-default locale mirrors
+      priority:
+        locale === defaultLocale
+          ? page.priority
+          : Math.max(0.3, Number((page.priority - 0.05).toFixed(2))),
+    };
+  })
+);
 
 export function escapeXml(value: string): string {
   return value

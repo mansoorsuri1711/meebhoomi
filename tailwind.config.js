@@ -17,6 +17,7 @@ module.exports = {
       },
       fontFamily: {
         sans: [
+          'var(--font-noto-deva)',
           'var(--font-outfit)',
           'system-ui',
           '-apple-system',
@@ -26,6 +27,7 @@ module.exports = {
         ],
         display: [
           'var(--font-syne)',
+          'var(--font-noto-deva)',
           'var(--font-outfit)',
           'system-ui',
           'sans-serif',

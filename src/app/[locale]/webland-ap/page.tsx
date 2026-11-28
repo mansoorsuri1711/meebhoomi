@@ -8,56 +8,69 @@ import { Link } from "@/i18n/navigation";
 import { requireLocale } from "@/i18n/locale";
 import { fillAppVars, hreflangLanguages, localeUrl } from "@/lib/i18n-format";
 import { imageObjectLicensing } from "@/lib/schemaImageLicensing";
-import { HERO_IMAGE, SITE_NAME, SITE_ORIGIN } from "@/lib/site";
+import {
+  HERO_IMAGE,
+  OFFICIAL_PORTAL_URL,
+  SITE_NAME,
+  SITE_ORIGIN,
+  WEBLAND_LOGIN_URL,
+} from "@/lib/site";
 
 type PageProps = { params: Promise<{ locale: string }> };
+
+const PATH = "/webland-ap" as const;
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const locale = requireLocale((await params).locale);
   const t = await getTranslations({ locale, namespace: "Meta" });
-  const url = localeUrl(locale, "/magic-brawl-pc");
+  const url = localeUrl(locale, PATH);
 
   return {
-    title: t("pcTitle"),
-    description: t("pcDescription"),
+    title: t("weblandTitle"),
+    description: t("weblandDescription"),
     alternates: {
       canonical: url,
-      languages: hreflangLanguages("/magic-brawl-pc"),
+      languages: hreflangLanguages(PATH),
     },
     openGraph: {
-      title: t("pcTitle"),
-      description: t("pcDescription"),
+      title: t("weblandTitle"),
+      description: t("weblandDescription"),
       url,
       siteName: SITE_NAME,
       type: "website",
-      images: [{ url: HERO_IMAGE, width: 512, height: 512, alt: t("pcTitle") }],
+      images: [{ url: HERO_IMAGE, width: 512, height: 512, alt: t("weblandTitle") }],
     },
     twitter: {
       card: "summary_large_image",
-      title: t("pcTitle"),
-      description: t("pcDescription"),
+      title: t("weblandTitle"),
+      description: t("weblandDescription"),
       images: [HERO_IMAGE],
     },
   };
 }
 
-export default async function MagicBrawlForPcPage({ params }: PageProps) {
+export default async function WeblandPage({ params }: PageProps) {
   const { locale } = await params;
   setRequestLocale(locale);
 
-  const t = await getTranslations("PC");
+  const t = await getTranslations("Webland");
   const tn = await getTranslations("Nav");
   const tc = await getTranslations("Common");
-  const pageUrl = localeUrl(locale, "/magic-brawl-pc");
+  const pageUrl = localeUrl(locale, PATH);
 
   const req = (t.raw("req") as string[]).map(fillAppVars);
   const steps = (t.raw("steps") as string[]).map(fillAppVars);
+  const services = (t.raw("services") as string[]).map(fillAppVars);
   const tips = (t.raw("tips") as string[]).map(fillAppVars);
   const problems = (
     t.raw("problems") as Array<{ title: string; text: string }>
   ).map((p) => ({
     title: fillAppVars(p.title),
     text: fillAppVars(p.text),
+  }));
+  const faqs = (t.raw("faqs") as Array<{ q: string; a: string }>).map((f) => ({
+    q: fillAppVars(f.q),
+    a: fillAppVars(f.a),
   }));
 
   const schemaData = {
@@ -72,7 +85,7 @@ export default async function MagicBrawlForPcPage({ params }: PageProps) {
         isPartOf: { "@id": `${SITE_ORIGIN}/#website` },
         primaryImageOfPage: {
           "@type": "ImageObject",
-          url: HERO_IMAGE,
+          url: `${SITE_ORIGIN}/meebhoomi.ap_.gov_.in_.webp`,
           ...imageObjectLicensing,
         },
       },
@@ -80,7 +93,7 @@ export default async function MagicBrawlForPcPage({ params }: PageProps) {
         "@type": "HowTo",
         name: t("stepsTitle"),
         description: t("intro"),
-        totalTime: "PT20M",
+        totalTime: "PT15M",
         step: steps.map((text, i) => ({
           "@type": "HowToStep",
           position: i + 1,
@@ -88,13 +101,25 @@ export default async function MagicBrawlForPcPage({ params }: PageProps) {
           text,
         })),
       },
+      {
+        "@type": "FAQPage",
+        mainEntity: faqs.map((f) => ({
+          "@type": "Question",
+          name: f.q,
+          acceptedAnswer: { "@type": "Answer", text: f.a },
+        })),
+      },
     ],
   };
+
+  const card =
+    "bg-white rounded-2xl p-8 mb-10 border border-slate-200 shadow-sm";
+  const h2 = "text-2xl md:text-3xl font-bold text-accent mb-6";
 
   return (
     <>
       <Script
-        id="pc-page-schema"
+        id="webland-page-schema"
         type="application/ld+json"
         strategy="afterInteractive"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaData) }}
@@ -105,7 +130,7 @@ export default async function MagicBrawlForPcPage({ params }: PageProps) {
           <Breadcrumbs
             items={[
               { label: tc("breadcrumbsHome"), href: "/" },
-              { label: tn("pc") },
+              { label: tn("webland") },
             ]}
           />
 
@@ -116,28 +141,43 @@ export default async function MagicBrawlForPcPage({ params }: PageProps) {
 
           <div className="flex justify-center mb-10">
             <Image
-              src="/coolglass_pin.webp"
+              src="/meebhoomi.ap_.gov_.in_.webp"
               alt={t("h1")}
               title={t("h1")}
-              width={220}
-              height={220}
-              className="object-contain"
+              width={480}
+              height={300}
+              className="object-contain rounded-xl h-auto w-auto max-w-full"
               priority
             />
           </div>
 
-          <section className="bg-white rounded-2xl p-8 mb-10 border border-slate-200 shadow-sm">
-            <h2 className="text-2xl md:text-3xl font-bold text-accent mb-6">{t("whyTitle")}</h2>
-            <p className="text-muted leading-relaxed mb-4">{t("whyP")}</p>
+          <section className={card}>
+            <h2 className={h2}>{t("whyTitle")}</h2>
+            <p className="text-muted leading-relaxed">{t("whyP")}</p>
+          </section>
+
+          <section className={card}>
+            <h2 className={h2}>{t("loginTitle")}</h2>
+            <p className="text-muted leading-relaxed mb-4">{t("loginP")}</p>
             <p>
-              <Link href="/magic-brawl-apk-indir" className="text-accent hover:underline">
-                {tn("download")}
-              </Link>
+              <a
+                href={WEBLAND_LOGIN_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-accent hover:underline break-all"
+              >
+                {WEBLAND_LOGIN_URL}
+              </a>
             </p>
           </section>
 
-          <section className="bg-white rounded-2xl p-8 mb-10 border border-slate-200 shadow-sm">
-            <h2 className="text-2xl md:text-3xl font-bold text-accent mb-6">{t("reqTitle")}</h2>
+          <section className={card}>
+            <h2 className={h2}>{t("whoTitle")}</h2>
+            <p className="text-muted leading-relaxed">{t("whoP")}</p>
+          </section>
+
+          <section className={card}>
+            <h2 className={h2}>{t("reqTitle")}</h2>
             <ul className="space-y-3 text-muted list-disc pl-6">
               {req.map((item) => (
                 <li key={item}>{item}</li>
@@ -145,8 +185,8 @@ export default async function MagicBrawlForPcPage({ params }: PageProps) {
             </ul>
           </section>
 
-          <section className="bg-white rounded-2xl p-8 mb-10 border border-slate-200 shadow-sm">
-            <h2 className="text-2xl md:text-3xl font-bold text-accent mb-6">{t("stepsTitle")}</h2>
+          <section className={card}>
+            <h2 className={h2}>{t("stepsTitle")}</h2>
             <ol className="space-y-5 text-muted list-decimal list-inside leading-relaxed">
               {steps.map((step) => (
                 <li key={step}>{step}</li>
@@ -154,8 +194,17 @@ export default async function MagicBrawlForPcPage({ params }: PageProps) {
             </ol>
           </section>
 
-          <section className="bg-white rounded-2xl p-8 mb-10 border border-slate-200 shadow-sm">
-            <h2 className="text-2xl md:text-3xl font-bold text-accent mb-6">{t("tipsTitle")}</h2>
+          <section className={card}>
+            <h2 className={h2}>{t("servicesTitle")}</h2>
+            <ul className="space-y-3 text-muted list-disc pl-6">
+              {services.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+          </section>
+
+          <section className={card}>
+            <h2 className={h2}>{t("tipsTitle")}</h2>
             <ul className="space-y-3 text-muted list-disc pl-6">
               {tips.map((tip) => (
                 <li key={tip}>{tip}</li>
@@ -163,8 +212,8 @@ export default async function MagicBrawlForPcPage({ params }: PageProps) {
             </ul>
           </section>
 
-          <section className="bg-white rounded-2xl p-8 mb-10 border border-slate-200 shadow-sm">
-            <h2 className="text-2xl md:text-3xl font-bold text-accent mb-4">{t("problemsTitle")}</h2>
+          <section className={card}>
+            <h2 className={`${h2} !mb-4`}>{t("problemsTitle")}</h2>
             <div className="space-y-4 text-muted leading-relaxed">
               {problems.map((p) => (
                 <p key={p.title}>
@@ -174,10 +223,40 @@ export default async function MagicBrawlForPcPage({ params }: PageProps) {
             </div>
           </section>
 
+          <section className={card}>
+            <h2 className={h2}>{t("portalTitle")}</h2>
+            <p className="text-muted leading-relaxed mb-4">{t("portalP")}</p>
+            <a
+              href={OFFICIAL_PORTAL_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-accent hover:underline"
+            >
+              {t("portalLink")}
+            </a>
+          </section>
+
+          <section className={card}>
+            <h2 className={h2}>{t("faqTitle")}</h2>
+            <div className="space-y-5">
+              {faqs.map((f) => (
+                <div key={f.q}>
+                  <h3 className="text-lg font-semibold text-ink mb-1">{f.q}</h3>
+                  <p className="text-muted leading-relaxed">{f.a}</p>
+                </div>
+              ))}
+            </div>
+          </section>
+
           <section className="bg-secondary rounded-2xl p-8 mb-4 text-center border border-accent/30">
             <h2 className="text-2xl font-bold text-accent mb-4">{t("ctaTitle")}</h2>
             <p className="text-muted mb-6 max-w-xl mx-auto">{t("ctaText")}</p>
-            <DownloadButton />
+            <div className="flex flex-col items-center gap-4">
+              <DownloadButton label={t("ctaLogin")} href={WEBLAND_LOGIN_URL} />
+              <Link href="/meebhoomi-1b" className="text-accent hover:underline font-semibold">
+                {t("ctaGuide")}
+              </Link>
+            </div>
           </section>
         </div>
       </article>

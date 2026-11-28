@@ -1,27 +1,36 @@
-# Magic Brawl (magicbrawl.tr)
+# Meebhoomi (meebhoomi.org)
 
-Turkish-first Next.js site for **Magic Brawl** — a Brawl Stars-style private server by Magic Team.
+Next.js guide for **Meebhoomi AP** — Andhra Pradesh land records (1B / ROR, Adangal, village maps, Webland, Bhu Naksha, Aadhaar linking, e-passbook).
 
 ## Stack
 
-- Next.js App Router + TypeScript + next-intl
-- **Turkish only** (`tr`) — no language switcher / no other locales
-- Domain: `https://magicbrawl.tr`
+- Next.js 15 App Router + TypeScript
+- next-intl (English + Hindi; English unprefixed, Hindi at `/hi`)
+- Tailwind CSS
+
+## Domain
+
+- Canonical: `https://meebhoomi.org`
+- Official portal (linked from CTAs): `https://meebhoomi.ap.gov.in/`
+
+## Routes
+
+- `/` · `/hi` — Meebhoomi AP hub
+- `/meebhoomi-1b` — 1B / ROR guide
+- `/meebhoomi-adangal` — Adangal guide
+- `/village-map` — Village map / FMB
+- `/webland-ap` · `/bhu-naksha-ap`
+- `/blog` + SERP articles
+- `/about` · `/contact` · `/privacy-policy` · `/disclaimer`
 
 ## Scripts
 
 ```bash
-npm install
 npm run dev
 npm run build
 npm start
 ```
 
-## Key routes (Turkish slugs)
+## Note
 
-- `/` — Ana sayfa (APK detayları, pinler, SSS)
-- `/magic-brawl-apk-indir` — Android kurulum
-- `/magic-brawl-ios-indir` — iOS IPA
-- `/magic-brawl-pc` — PC emülatör
-- `/blog` — SERP odaklı yazılar
-- `/hakkimizda` · `/iletisim` · `/gizlilik-politikasi` · `/sorumluluk-reddi`
+meebhoomi.org is an independent educational guide and is **not** affiliated with the Government of Andhra Pradesh.

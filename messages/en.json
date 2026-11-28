@@ -1,0 +1,1045 @@
+{
+  "Meta": {
+    "homeTitle": "Meebhoomi AP: Land Records, 1B, Adangal & Maps Guide",
+    "homeDescription": "Meebhoomi AP (మీ భూమి) guide: how to view 1B/ROR, Adangal, village maps, e-passbook and Aadhaar status on the official portal meebhoomi.ap.gov.in. Step-by-step help.",
+    "oneBTitle": "Meebhoomi 1B / ROR: View and Print Record of Rights",
+    "oneBDescription": "How to check Meebhoomi 1B (ROR) online: owner names, survey number, extent and land type. Steps to search, read and print 1B from the official AP portal.",
+    "adangalTitle": "Meebhoomi Adangal: Check Village Adangal Online in AP",
+    "adangalDescription": "Step-by-step guide to view and print Meebhoomi Adangal (village adangal) with Khata number on the official Andhra Pradesh land records portal.",
+    "appTitle": "Meebhoomi Village Map & FMB: View AP Land Maps Online",
+    "appDescription": "How to view Meebhoomi village maps, LP maps and FMB sketches online for Andhra Pradesh land parcels. Steps for District → Mandal → Village search.",
+    "aboutTitle": "About Meebhoomi.org: Independent AP Land Records Guide",
+    "aboutDescription": "Meebhoomi.org is an independent educational guide to Andhra Pradesh land records. We are not affiliated with the AP Government; the official portal is meebhoomi.ap.gov.in.",
+    "contactTitle": "Contact Meebhoomi.org: Guide Feedback and Support",
+    "contactDescription": "Contact the Meebhoomi.org team at support@meebhoomi.org for feedback, corrections to our guides or general questions. We cannot edit government land records.",
+    "privacyTitle": "Privacy Policy: Meebhoomi.org",
+    "privacyDescription": "Read how Meebhoomi.org handles analytics, cookies and any messages you send. We never ask for your Aadhaar number, OTP or land documents.",
+    "disclaimerTitle": "Disclaimer: Meebhoomi.org Is Not a Government Website",
+    "disclaimerDescription": "Meebhoomi.org is an independent informational site and is not affiliated with the Government of Andhra Pradesh. Official records are on meebhoomi.ap.gov.in.",
+    "notFoundTitle": "Page Not Found: Meebhoomi.org",
+    "blogTitle": "Meebhoomi AP Blog: Land Record Guides and How-Tos",
+    "blogDescription": "Practical Meebhoomi AP articles: checking land details, portal login questions, Aadhaar linking, e-passbook, ROFR and land dispute information.",
+    "downloadTitle": "Meebhoomi 1B / ROR: View and Print Record of Rights",
+    "downloadDescription": "How to check Meebhoomi 1B (ROR) online: owner names, survey number, extent and land type. Steps to search, read and print 1B from the official AP portal.",
+    "iosTitle": "Meebhoomi Adangal: Check Village Adangal Online in AP",
+    "iosDescription": "Step-by-step guide to view and print Meebhoomi Adangal (village adangal) with Khata number on the official Andhra Pradesh land records portal.",
+    "pcTitle": "Meebhoomi Village Map & FMB: View AP Land Maps Online",
+    "pcDescription": "How to view Meebhoomi village maps, LP maps and FMB sketches online for Andhra Pradesh land parcels. Steps for District → Mandal → Village search.",
+    "weblandTitle": "Webland AP Login Guide: What It Is and Who Can Use It",
+    "weblandDescription": "Plain-English guide to Webland AP (webland.ap.gov.in): what the revenue backend does, who logs in, and when citizens should use MeeSeva or the public Meebhoomi portal instead.",
+    "bhuNakshaTitle": "Bhu Naksha AP: View Village Map and FMB on Meebhoomi",
+    "bhuNakshaDescription": "How Bhu Naksha style cadastral maps relate to Andhra Pradesh land records, and how to open the LP Map / FMB / Village Map on meebhoomi.ap.gov.in step by step."
+  },
+  "Nav": {
+    "home": "Home",
+    "oneB": "1B / ROR",
+    "adangal": "Adangal",
+    "app": "Village Map",
+    "blog": "Blog",
+    "about": "About",
+    "contact": "Contact",
+    "openPortal": "Open Official Portal",
+    "guides": "Guides",
+    "installGuide": "Guides",
+    "main": "MAIN",
+    "info": "INFO",
+    "download": "1B / ROR",
+    "ios": "Adangal",
+    "pc": "Village Map",
+    "compare": "Adangal",
+    "downloadNow": "Open Official Portal",
+    "villageMap": "Village Map",
+    "webland": "Webland AP",
+    "bhuNaksha": "Bhu Naksha"
+  },
+  "Footer": {
+    "aboutText": "Meebhoomi.org is an independent educational guide to Andhra Pradesh land records. We explain how to use the official Meebhoomi portal, but we are not affiliated with the Government of Andhra Pradesh.",
+    "quickLinks": "Quick Links",
+    "resources": "Resources",
+    "downloadApp": "Official portal",
+    "downloadAppText": "Land records are viewed only on the Government of Andhra Pradesh portal meebhoomi.ap.gov.in. meebhoomi.org is an independent guide.",
+    "officialPortal": "Official portal",
+    "emailLabel": "Email",
+    "privacy": "Privacy Policy",
+    "disclaimer": "Disclaimer",
+    "copyright": "© 2026 Meebhoomi.org. Independent guide site, not affiliated with the Government of Andhra Pradesh."
+  },
+  "Common": {
+    "ratings": "guide ratings",
+    "freeAndroidGame": "Free · Official AP portal · Land records",
+    "downloads": "Citizens",
+    "appSize": "Access",
+    "loading": "Loading…",
+    "errorTitle": "Something went wrong",
+    "errorRetry": "Try again",
+    "breadcrumbsHome": "Home",
+    "officialPortalUrl": "https://meebhoomi.ap.gov.in/",
+    "portalBadge": "Free · Official AP portal · Land records"
+  },
+  "Home": {
+    "h1": "Meebhoomi AP: Check 1B, Adangal and Village Maps Online",
+    "subtitle": "మీ భూమి · Andhra Pradesh land records guide · Free to view · Telugu and English",
+    "intro": "Meebhoomi AP (మీ భూమి, also searched as mee bhoomi, meebhumi or mana bhoomi) is the Andhra Pradesh government's online window into land records. Instead of waiting in a queue at the village office, you can open the portal, choose your district, mandal and village, and read your 1-B, Adangal or village map on screen. Meebhoomi.org is an independent guide that explains each step in plain English so you know what to click, what each record means and what to do when something looks wrong.",
+    "portalNote": "Important: meebhoomi.org is not the government website. All official records are on https://meebhoomi.ap.gov.in/. We never ask for your Aadhaar number, OTP or payment, and we cannot edit land records.",
+    "tableTitle": "Meebhoomi AP Portal and Service Details",
+    "table": {
+      "portalName": "Portal Name",
+      "officialUrl": "Official URL",
+      "category": "Category",
+      "year": "Record Basis",
+      "languages": "Languages",
+      "access": "Access",
+      "price": "Fee for Viewing",
+      "rating": "Main Searches",
+      "update": "Corrections Handled Through",
+      "department": "Department",
+      "appName": "Portal Name",
+      "package": "Official URL",
+      "version": "Record Basis",
+      "size": "Languages",
+      "os": "Access",
+      "season": "Department"
+    },
+    "whatTitle": "What Is Meebhoomi AP?",
+    "whatP1": "Meebhoomi is the land records portal of the Government of Andhra Pradesh, run under the revenue department. The name combines the Telugu words for \"your\" and \"land\", which is why you will often see it written as మీ భూమి. The portal brings together records that used to sit in village registers: the 1-B (Record of Rights), the Adangal (village account), village maps and several citizen services connected to land.",
+    "whatP2": "Most visitors arrive with one practical question. A buyer wants to confirm who is recorded as owner and how much land a survey number covers. A farmer wants an Adangal for a crop loan or insurance. A family wants to check whether Aadhaar is linked to the khata, or whether a plot appears in the disputed list. Meebhoomi answers these questions through searches that follow the same pattern: pick the location, enter a survey or khata number, complete the captcha and read the result.",
+    "whatP3": "Keep in mind that the portal shows records as entered by the revenue department. It is an excellent first check, but it is not a title document. If you are buying or selling, combine it with the registered deed and the encumbrance certificate from the Registration department, and if you find an error, corrections are handled by revenue officials through the Webland system rather than on the public search pages.",
+    "whyTitle": "Why Meebhoomi AP Matters for Landowners",
+    "whyP1": "Land is usually the largest asset a family owns, and small errors in a record can block a loan, delay a scheme payment or cause a dispute years later. Having the record online means you can verify it yourself, at any hour, and catch problems while documents are still easy to find. It also reduces the need to rely on middlemen who charge for information that the government offers free of cost.",
+    "whyAdv1Title": "Verify before you pay",
+    "whyAdv1": "Check owner names, extent and land classification before advancing money on a purchase. A five-minute search can reveal a mismatch with the seller's papers.",
+    "whyAdv2Title": "Supports loans and schemes",
+    "whyAdv2": "Banks and agriculture schemes often ask for a 1-B or Adangal. Knowing what yours says in advance helps you fix gaps before an application is rejected.",
+    "whyAdv3Title": "Telugu and English reading",
+    "whyAdv3": "Records and menus are available in Telugu with English options, so family members who are more comfortable in Telugu can read the same data.",
+    "officialNote": "Use only the official portal for records. If a website asks for payment, an OTP or your Aadhaar number just to display a record, close it and return to meebhoomi.ap.gov.in.",
+    "servicesTitle": "Core Meebhoomi AP Services",
+    "service1BTitle": "1-B / Record of Rights (ROR)",
+    "service1BP": "The 1-B is the primary ownership record for a survey number. It lists the pattadar names, the father's or husband's name, extent in acres and cents, land classification and the khata number. Use it when you want to confirm who owns a piece of land and in what share. Our dedicated 1B / ROR guide shows how to search, read and print it.",
+    "serviceAdangalTitle": "Adangal (Village Account)",
+    "serviceAdangalP": "The Adangal is maintained village by village and records who is actually cultivating the land, what crop is grown, the season and the source of irrigation. Farmers need it for crop loans, insurance and input subsidies. It can differ from the 1-B when land is leased, and that is normal, so our Adangal guide explains how to compare the two.",
+    "moreServicesTitle": "More Meebhoomi Services You May Need",
+    "pinsTitle": "More Meebhoomi Services You May Need",
+    "pinsIntro": "Beyond the 1-B and Adangal, the portal links to village maps and FMB sketches, Aadhaar seeding status, the e-passbook, Record of Forest Rights (ROFR) information and a land dispute check. Each one answers a different question, and our blog walks through them one at a time so you can pick the right tool without clicking at random.",
+    "pinsCta": "Read the Meebhoomi blog guides",
+    "featuresTitle": "What You Can Do on Meebhoomi AP",
+    "features": [
+      {
+        "title": "View 1-B / ROR online",
+        "text": "Search by survey number, khata number or name to see recorded owners, extent and classification without visiting the revenue office."
+      },
+      {
+        "title": "Check the Adangal",
+        "text": "See cultivator, crop, season and irrigation source for a survey number, which is the record most agriculture schemes ask for."
+      },
+      {
+        "title": "Open village maps and FMB sketches",
+        "text": "Look at survey number outlines and neighbouring numbers to understand boundaries before a purchase or a measurement request."
+      },
+      {
+        "title": "Check Aadhaar seeding status",
+        "text": "Find out whether an Aadhaar entry is linked to a khata, and learn what to do if it is missing."
+      },
+      {
+        "title": "Use e-passbook details",
+        "text": "Access the digital summary of a landholder's holdings, drawn from the same database as the 1-B, for loans and schemes."
+      },
+      {
+        "title": "Read ROFR information",
+        "text": "Look up Record of Forest Rights entries for land recognised under the Forest Rights Act in forest-fringe villages."
+      },
+      {
+        "title": "Check village land dispute flags",
+        "text": "See whether a survey number has been marked as disputed in revenue records, as an early caution before dealing in land."
+      },
+      {
+        "title": "Print or save records",
+        "text": "Save the result as a PDF for a bank file, a legal consult or your own records, and note the date you viewed it."
+      },
+      {
+        "title": "Know the correction route",
+        "text": "Understand that name, extent and mutation changes go through Webland via MeeSeva or the mandal office, not through the public search."
+      }
+    ],
+    "highlightsTitle": "Why People Use This Guide",
+    "highlights": [
+      {
+        "title": "Plain-English steps",
+        "text": "Each guide lists the exact screens in order, with the documents to keep ready, so you do not waste time on trial and error."
+      },
+      {
+        "title": "Records explained",
+        "text": "We explain what each column in the 1-B or Adangal means so you can spot an error rather than just read numbers."
+      },
+      {
+        "title": "Honest about limits",
+        "text": "We state clearly what an online record proves, what it does not, and who can correct it."
+      },
+      {
+        "title": "Links to the official source",
+        "text": "Every action points back to meebhoomi.ap.gov.in, so you always end up on the real portal."
+      }
+    ],
+    "recordsTitle": "Adangal vs 1B vs Village Maps",
+    "recordsIntro": "These records are often confused, but each one answers a different question.",
+    "gameModesTitle": "Adangal vs 1B vs Village Maps",
+    "records": [
+      {
+        "title": "1-B (ROR): Who owns it?",
+        "text": "Shows pattadar names, extent, land type and khata number for a survey number. Choose this for ownership checks and purchase verification."
+      },
+      {
+        "title": "Adangal: Who cultivates it?",
+        "text": "A village-level account of cultivators, crops, seasons and irrigation. Choose this for crop loans, insurance and scheme eligibility."
+      },
+      {
+        "title": "Village map / FMB: Where is it?",
+        "text": "A sketch of survey numbers and neighbours. Choose this to understand boundaries and to prepare for a mandal surveyor's measurement."
+      },
+      {
+        "title": "e-Passbook: What does the holder own?",
+        "text": "A holder-wise digital summary of survey numbers owned. Useful for loans and for comparing against the 1-B."
+      },
+      {
+        "title": "ROFR: Forest rights",
+        "text": "Applies only to land recognised under the Forest Rights Act. Not relevant for ordinary revenue patta land."
+      },
+      {
+        "title": "Dispute check: Any caution?",
+        "text": "Shows survey numbers flagged as disputed in revenue records. A flag is a caution, not a court verdict."
+      }
+    ],
+    "gameModes": [
+      {
+        "title": "1-B (ROR): Who owns it?",
+        "text": "Shows pattadar names, extent, land type and khata number for a survey number. Choose this for ownership checks and purchase verification."
+      },
+      {
+        "title": "Adangal: Who cultivates it?",
+        "text": "A village-level account of cultivators, crops, seasons and irrigation. Choose this for crop loans, insurance and scheme eligibility."
+      },
+      {
+        "title": "Village map / FMB: Where is it?",
+        "text": "A sketch of survey numbers and neighbours. Choose this to understand boundaries and to prepare for a mandal surveyor's measurement."
+      },
+      {
+        "title": "e-Passbook: What does the holder own?",
+        "text": "A holder-wise digital summary of survey numbers owned. Useful for loans and for comparing against the 1-B."
+      },
+      {
+        "title": "ROFR: Forest rights",
+        "text": "Applies only to land recognised under the Forest Rights Act. Not relevant for ordinary revenue patta land."
+      },
+      {
+        "title": "Dispute check: Any caution?",
+        "text": "Shows survey numbers flagged as disputed in revenue records. A flag is a caution, not a court verdict."
+      }
+    ],
+    "needTitle": "What You Need Before You Start",
+    "needWebTitle": "Device and connection",
+    "needWeb": [
+      "A phone, tablet or computer with an up-to-date browser (a laptop is best for printing)",
+      "A stable internet connection; the portal can be slow at peak hours",
+      "Ability to read the captcha, or someone nearby who can help",
+      "A PDF viewer or the browser's Save as PDF option"
+    ],
+    "needDocsTitle": "Details to keep ready",
+    "needDocs": [
+      "District, mandal and the exact revenue village name",
+      "Survey number with sub-division, for example 123/2A",
+      "Khata or account number from an old passbook, if you have it",
+      "The owner's name as spelt in your registered document",
+      "A copy of the sale deed or passbook to compare against the result"
+    ],
+    "needTipsTitle": "Tips for smoother searches",
+    "needTips": [
+      "Try the survey number first, since names are often spelt several ways",
+      "If the village is not listed, check the spelling in your deed or ask the VRO",
+      "Search in a quieter period such as early morning if the portal is slow",
+      "Write down the date you viewed the record because records change after mutations"
+    ],
+    "reqTitle": "What You Need Before You Start",
+    "reqAndroidTitle": "Device and connection",
+    "reqAndroid": [
+      "A phone, tablet or computer with an up-to-date browser (a laptop is best for printing)",
+      "A stable internet connection; the portal can be slow at peak hours",
+      "Ability to read the captcha, or someone nearby who can help",
+      "A PDF viewer or the browser's Save as PDF option"
+    ],
+    "reqIosTitle": "Details to keep ready",
+    "reqIos": [
+      "District, mandal and the exact revenue village name",
+      "Survey number with sub-division, for example 123/2A",
+      "Khata or account number from an old passbook, if you have it",
+      "The owner's name as spelt in your registered document",
+      "A copy of the sale deed or passbook to compare against the result"
+    ],
+    "reqWinTitle": "Tips for smoother searches",
+    "reqWin": [
+      "Try the survey number first, since names are often spelt several ways",
+      "If the village is not listed, check the spelling in your deed or ask the VRO",
+      "Search in a quieter period such as early morning if the portal is slow",
+      "Write down the date you viewed the record because records change after mutations"
+    ],
+    "howToTitle": "How to Check Land Records on Meebhoomi AP",
+    "installIntro": "The steps below work for the 1-B and Adangal searches, and they are very similar for the other services. Menu labels can change when the government updates the portal, so follow the intent of each step rather than looking for identical wording.",
+    "installTitle": "How to Check Land Records on Meebhoomi AP",
+    "installSteps": [
+      "Open https://meebhoomi.ap.gov.in/ in your browser and check that the address ends in .gov.in.",
+      "Choose the service you need from the home page: 1-B / ROR for ownership, Adangal for cultivation, or Village Map for survey sketches.",
+      "Select the district, mandal and revenue village from the drop-down lists.",
+      "Pick your search method: survey number, khata or account number, or name where available.",
+      "Enter the number exactly as in your documents, including any sub-division, and complete the captcha.",
+      "Open the matching entry and read owner or cultivator names, extent, classification and remarks.",
+      "Compare the result with your sale deed or passbook, then print or save the page as a PDF.",
+      "If something is wrong, note the survey and khata numbers and apply for correction through MeeSeva or the mandal revenue office."
+    ],
+    "accountTitle": "Staying Safe Online",
+    "accountP": "The public land record searches do not need an account, a password or payment. Never share your Aadhaar number, OTP or bank details with a website that offers to unlock records, and do not trust search ads that imitate the portal. When in doubt, type meebhoomi.ap.gov.in yourself.",
+    "tipsTitle": "Practical Tips for Better Results",
+    "tips": [
+      "Use the survey number with its sub-division; 123 and 123/2A can return different entries.",
+      "Compare the 1-B, Adangal and passbook once a year, ideally before the crop season.",
+      "Save a PDF and the date of each check so you can show what the record said at that time.",
+      "Check village map neighbours if a boundary matters, not only your own survey number.",
+      "For a property purchase, add an encumbrance certificate from the Registration department to the Meebhoomi check.",
+      "Ask the Village Revenue Officer for the correct revenue village name if the list does not show yours."
+    ],
+    "prosConsTitle": "Meebhoomi AP: Strengths and Limits",
+    "prosTitle": "Advantages",
+    "pros": [
+      "Free to view the main land records on the official portal",
+      "Available any time without visiting the revenue office",
+      "Covers 1-B, Adangal, maps and several related services in one place",
+      "Telugu and English options for different readers",
+      "Gives a quick first check before buying, lending or applying for a scheme"
+    ],
+    "consTitle": "Limitations",
+    "cons": [
+      "An online record is not a title deed and can contain errors",
+      "Corrections cannot be made on public pages and need an application",
+      "The portal can be slow or briefly unavailable at peak times",
+      "Menu names and layout change, so older screenshots may not match"
+    ],
+    "safetyTitle": "Is It Safe to Use?",
+    "safetyP": "The official portal at meebhoomi.ap.gov.in is run by the government and viewing records does not require you to give personal details. The risk comes from imitation sites and agents. Stay on the official domain and avoid paying anyone for information that is free to view.",
+    "troubleTitle": "Troubleshooting Common Problems",
+    "trouble": [
+      {
+        "title": "Village or survey number is not found",
+        "text": "Check the spelling against your deed, try the khata number, or ask the Village Revenue Officer whether the village or survey sub-division was re-organised."
+      },
+      {
+        "title": "Captcha keeps failing",
+        "text": "Refresh the captcha, type slowly and avoid opening several tabs. A different browser or clearing the cache often helps."
+      },
+      {
+        "title": "Portal is slow or shows an error",
+        "text": "Government portals can be busy or under maintenance. Retry in the early morning or later in the day and avoid unofficial mirror sites."
+      },
+      {
+        "title": "Owner name or extent looks wrong",
+        "text": "Do not try to fix it on the public page. Gather your registered document and passbook and apply through MeeSeva or the mandal revenue office for Webland correction."
+      },
+      {
+        "title": "Printout looks cut off",
+        "text": "Use a desktop browser, choose Landscape in the print dialog or save as PDF instead of printing from a phone."
+      }
+    ],
+    "supportTitle": "Need Help With This Guide?",
+    "supportP1": "If a step in our guides does not match what you see on the portal, or if you spotted an outdated detail, write to support@meebhoomi.org. We use that feedback to keep the guides accurate.",
+    "supportP2": "Please do not send Aadhaar numbers, OTPs or land documents by email. We are an independent guide and cannot view or change government records; for record problems contact your Village Revenue Officer, MeeSeva centre or mandal revenue office.",
+    "supportP": "If a step in our guides does not match what you see on the portal, write to support@meebhoomi.org. We are an independent guide and cannot view or change government records.",
+    "faqTitle": "Meebhoomi AP: Frequently Asked Questions",
+    "faqs": [
+      {
+        "q": "Is there a Meebhoomi AP login for the public?",
+        "a": "The public land record searches such as 1-B, Adangal and village maps do not require a citizen login. Accounts exist for authorised officials who maintain records. If a site asks you to register or pay just to view a record, check that you are on meebhoomi.ap.gov.in."
+      },
+      {
+        "q": "Is Meebhoomi AP free to use?",
+        "a": "Yes, viewing records on the official portal is free. Some certified copies from government offices may carry a small official fee, but you should never pay an agent simply to see an online record."
+      },
+      {
+        "q": "What is the difference between 1B and Adangal?",
+        "a": "The 1-B (Record of Rights) lists the owners, extent and classification of a survey number. The Adangal is a village account of who cultivates the land, what crop is grown and the irrigation source. They can differ when land is leased out."
+      },
+      {
+        "q": "Can I use Meebhoomi on my phone?",
+        "a": "Yes. Meebhoomi is a government website. Open https://meebhoomi.ap.gov.in/ in your phone browser (Chrome or Safari). You do not need to install any app — use the official website in your browser. Use the Important Links on this site to jump to 1B, Adangal, maps and other services."
+      },
+      {
+        "q": "Is Meebhoomi available in Telugu?",
+        "a": "Yes. The portal offers Telugu (మీ భూమి) and English, so you can read menus and many results in the language you prefer."
+      },
+      {
+        "q": "What is the official Meebhoomi website?",
+        "a": "The official portal is https://meebhoomi.ap.gov.in/. Look for the .gov.in ending. Meebhoomi.org is an independent guide and not the government site."
+      },
+      {
+        "q": "Can I get an encumbrance certificate (EC) from Meebhoomi?",
+        "a": "No. The EC is issued by the Registration and Stamps department, which keeps registered document history. Meebhoomi shows revenue records. For property purchases use both."
+      },
+      {
+        "q": "How can I correct a mistake in my land record?",
+        "a": "Corrections are processed by revenue officials through the Webland system. Apply through a MeeSeva centre or the mandal revenue office with your registered deed, passbook and Aadhaar. The public search pages cannot edit records."
+      },
+      {
+        "q": "Does Meebhoomi show land disputes?",
+        "a": "The portal includes information on survey numbers flagged as disputed in revenue records. A flag is a caution and not a court judgement, and missing flags do not guarantee a plot is free of conflict."
+      },
+      {
+        "q": "Is meebhoomi.org affiliated with the AP Government?",
+        "a": "No. We are an independent educational guide. We explain how to use the official portal and never ask for personal details or payments."
+      }
+    ],
+    "ctaTitle": "Open the Official Portal and Check Your Record",
+    "ctaText": "Keep your survey number and village name ready, open the official Meebhoomi AP portal and follow our guides for 1-B, Adangal and maps. It takes only a few minutes.",
+    "latestBlogTitle": "Latest Meebhoomi AP Guides",
+    "blogPreviewTitle": "Latest Meebhoomi AP Guides",
+    "androidOnlyNote": "Important: meebhoomi.org is not the government website. All official records are on https://meebhoomi.ap.gov.in/.",
+    "privateServerTitle": "Why Meebhoomi AP Matters for Landowners",
+    "privateServerP1": "Land is usually the largest asset a family owns, and small errors in a record can block a loan, delay a scheme payment or cause a dispute years later. Having the record online means you can verify it yourself, at any hour.",
+    "privateServerAdv1Title": "Verify before you pay",
+    "privateServerAdv1": "Check owner names, extent and land classification before advancing money on a purchase.",
+    "privateServerAdv2Title": "Supports loans and schemes",
+    "privateServerAdv2": "Banks and agriculture schemes often ask for a 1-B or Adangal. Knowing what yours says helps you fix gaps early.",
+    "privateServerAdv3Title": "Telugu and English reading",
+    "privateServerAdv3": "Records and menus are available in Telugu with English options.",
+    "accountSafetyNote": "Use only the official portal for records. Never share your Aadhaar number or OTP with a website that offers to display a record.",
+    "modesTitle": "Core Meebhoomi AP Services",
+    "vanillaTitle": "1-B / Record of Rights (ROR)",
+    "vanillaP": "The 1-B is the primary ownership record for a survey number, listing pattadar names, extent, classification and khata number.",
+    "infinityTitle": "Adangal (Village Account)",
+    "infinityP": "The Adangal records who cultivates the land, the crop, the season and the irrigation source, and is needed for crop loans and insurance.",
+    "importantLinksTitle": "Important Links",
+    "importantLinks": [
+      {
+        "label": "Meebhoomi Portal",
+        "hint": "Official AP land records home"
+      },
+      {
+        "label": "ROFR Adangal / Village 1B",
+        "hint": "Record of rights & ROFR"
+      },
+      {
+        "label": "Download E-Passbook",
+        "hint": "Electronic land passbook"
+      },
+      {
+        "label": "Village Land Dispute",
+        "hint": "Village-wise dispute report"
+      },
+      {
+        "label": "Aadhaar Linking Status",
+        "hint": "Check Aadhaar seed status"
+      },
+      {
+        "label": "Application Status",
+        "hint": "Track mutation & applications"
+      }
+    ],
+    "calculatorTitle": "Andhra Pradesh Land Value & Registry Calculator",
+    "calculatorSubtitle": "Estimate land market value, IGRS stamp duty, transfer duty and registration fees before you visit the Sub-Registrar office.",
+    "calculatorDisclaimer": "Independent estimation tool — not an official government calculator. Rates shown are illustrative guidelines only. Confirm exact stamp duty, transfer duty and registration fees on the official AP IGRS portal before any payment or deed.",
+    "officialPortalsTitle": "Andhra Pradesh Official Land Portals",
+    "recordsCatalogTitle": "Land Records You Can View on Meebhoomi",
+    "landDetailsTitle": "View Your Land Details",
+    "landDetails": [
+      "1-B / Village 1-B (ROR)",
+      "Adangal / Village Adangal",
+      "LP Map / Village Map / FMB",
+      "Survey No. Dispute Register Report"
+    ],
+    "applicationDetailsTitle": "View Your Application Details",
+    "applicationDetails": [
+      "Mutation acceptance / LP records",
+      "Land use alteration",
+      "Land ownership records",
+      "LP record report"
+    ],
+    "howtoSections": [
+      {
+        "id": "adangal",
+        "title": "Check Adangal / Village Adangal",
+        "href": "/meebhoomi-adangal",
+        "steps": [
+          "Open meebhoomi.ap.gov.in and choose the Adangal / Village Adangal option.",
+          "Pick your District, Mandal and Village from the drop-downs.",
+          "Select the survey number or Khata number and enter the captcha.",
+          "Submit to view the Adangal, then print or save it."
+        ]
+      },
+      {
+        "id": "1b",
+        "title": "Check 1B / Village 1B",
+        "href": "/meebhoomi-1b",
+        "steps": [
+          "Go to meebhoomi.ap.gov.in and open the 1-B / Village 1-B service.",
+          "Select District, Mandal and Village.",
+          "Search by survey number or owner name when offered.",
+          "Enter the captcha and open the 1-B report to read owner names and extent."
+        ]
+      },
+      {
+        "id": "map",
+        "title": "Check LP Map / Village Map / FMB",
+        "href": "/village-map",
+        "steps": [
+          "Open meebhoomi.ap.gov.in and select the LP Map / FMB / Village Map option.",
+          "Choose District, Mandal and Village.",
+          "Select the survey number or village map view.",
+          "View the map or FMB sketch and compare it with your 1-B."
+        ]
+      },
+      {
+        "id": "rofr",
+        "title": "Check ROFR Adangal / Village 1B",
+        "href": "/blog/meebhoomi-rofr-land-dispute",
+        "steps": [
+          "Open meebhoomi.ap.gov.in and find the ROFR Adangal / Grama 1-B link.",
+          "Select your District, Mandal and Village.",
+          "Enter the survey number or details the page asks for.",
+          "Open the report and note any forest-rights entries."
+        ]
+      },
+      {
+        "id": "epassbook",
+        "title": "Download E-Passbook",
+        "href": "/blog/meebhoomi-aadhaar-linking-epassbook",
+        "steps": [
+          "Open the Download Electronic Pass Book option on meebhoomi.ap.gov.in.",
+          "Select District, Mandal and Village.",
+          "Enter the survey number or pattadar details requested.",
+          "Verify with captcha and download the passbook PDF."
+        ]
+      },
+      {
+        "id": "aadhaar",
+        "title": "Check Aadhaar Linking Status",
+        "href": "/blog/meebhoomi-aadhaar-linking-epassbook",
+        "steps": [
+          "Open the Aadhaar Linking Status option on meebhoomi.ap.gov.in.",
+          "Choose your District, Mandal and Village.",
+          "Search using the survey number or Khata details.",
+          "Read the status shown and never share your Aadhaar number with third-party sites."
+        ]
+      },
+      {
+        "id": "dispute",
+        "title": "Check Village Land Dispute",
+        "href": "/blog/meebhoomi-rofr-land-dispute",
+        "steps": [
+          "Open the Village Land Dispute report on meebhoomi.ap.gov.in.",
+          "Select District, Mandal and Village.",
+          "Submit to see disputed survey numbers listed for the village.",
+          "Contact the Mandal Revenue Office if your survey number appears."
+        ]
+      }
+    ],
+    "aadhaarBlockTitle": "Aadhaar Linking",
+    "aadhaarBlockP": "Check whether your land record is linked (seeded) with Aadhaar on the official Meebhoomi portal. Keep your Aadhaar and village details ready, and never share OTPs with unofficial sites.",
+    "disputeBlockTitle": "Land Dispute",
+    "disputeBlockP": "View village-wise land dispute information published on Meebhoomi so you can see if a survey number appears in a dispute list before you buy or borrow against the land.",
+    "epassbookBlockTitle": "E-Passbook",
+    "epassbookBlockP": "Request or download the electronic passbook (e-passbook) from the official Meebhoomi service when the portal asks for account and mobile OTP verification.",
+    "reportsTitle": "Sample Meebhoomi Reports",
+    "reportsIntro": "Wide report screenshots are shown full-width below so every column stays readable.",
+    "heroMetaLand": "AP Land Records"
+  },
+  "Download": {
+    "h1": "Meebhoomi 1B / ROR: How to View and Print Your Record of Rights",
+    "intro": "The 1-B, also called the Record of Rights (ROR), is the main ownership record for land in Andhra Pradesh. This guide shows how to open it on the official Meebhoomi portal, read each column and save a copy. Meebhoomi.org is an independent guide, and the record itself is always viewed at meebhoomi.ap.gov.in.",
+    "ctaTitle": "Open the Official 1-B Service",
+    "ctaText": "Free to view · Telugu and English · meebhoomi.ap.gov.in",
+    "infoTitle": "1-B / ROR at a Glance",
+    "installTitle": "Steps to View 1-B Online",
+    "installSteps": [
+      "Open https://meebhoomi.ap.gov.in/ and confirm the address ends in .gov.in.",
+      "Choose the 1-B / ROR option from the services on the home page.",
+      "Select the district, mandal and revenue village.",
+      "Search by survey number, khata number or name, whichever you have.",
+      "Enter the value, solve the captcha and submit.",
+      "Open the matching khata and review owner names, extent, classification and remarks.",
+      "Print or save the page as a PDF and note the date you viewed it."
+    ],
+    "iosTitle": "Also check Adangal for the same land",
+    "iosIntro": "1-B shows ownership (Record of Rights). Adangal shows cultivation / village account details. Many users open both for the same survey or khata number.",
+    "iosSteps": [
+      "After you finish the 1-B report, keep the same District, Mandal and Village ready.",
+      "Open the Adangal / Village Adangal option on meebhoomi.ap.gov.in.",
+      "Search by Khata number or village as the portal allows.",
+      "Compare owner names, survey numbers and extents with your 1-B printout.",
+      "Use our Adangal guide if any Telugu menu label is unclear."
+    ],
+    "afterTitle": "After You Download the 1-B",
+    "afterP": "Compare the result with your sale deed and passbook. If everything agrees, keep the PDF with your property file. If a name or extent is wrong, do not try to alter it online; apply for correction through a MeeSeva centre or the mandal revenue office, where officials process changes in the Webland system. For purchases, also request an encumbrance certificate from the Registration department.",
+    "againTitle": "Cannot Find Your Record?"
+  },
+  "PC": {
+    "h1": "Meebhoomi Village Map & FMB Online",
+    "intro": "Meebhoomi lets Andhra Pradesh citizens view village maps, LP maps and FMB (Field Measurement Book) sketches online. This guide explains how to open map services on the official portal meebhoomi.ap.gov.in — a government website, not an app store download.",
+    "whyTitle": "Why Village Map and FMB matter",
+    "whyP": "Village maps and FMB sketches help you see parcel shape and location alongside 1B and Adangal text records. They support basic verification before property decisions — always treat the official portal as the source of truth.",
+    "reqTitle": "What you need",
+    "req": [
+      "A phone, tablet or computer with a normal web browser",
+      "District, Mandal and Village names for the land",
+      "Survey number when the portal asks for it",
+      "Stable internet to load map or PDF views"
+    ],
+    "stepsTitle": "How to view Village Map / FMB on Meebhoomi",
+    "steps": [
+      "Open https://meebhoomi.ap.gov.in/ in your browser.",
+      "Choose the LP Map / FMB / Village Map option (Telugu: మీ L.P Map/FMB/గ్రామ పటం).",
+      "Select District → Mandal → Village.",
+      "Choose village map or FMB by survey number when prompted.",
+      "Enter captcha if asked and submit.",
+      "View the map or PDF on screen and print or save if the portal allows."
+    ],
+    "tipsTitle": "Tips for map searches",
+    "tips": [
+      "Maps are reference views from the revenue department — always verify with official staff when buying or selling land.",
+      "If the map is blank, try another browser or check that the village selection is correct.",
+      "For cadastral / Bhu Naksha style maps, use the related official AP mapping services linked from government pages.",
+      "Keep a note of survey number and date when you print a map extract."
+    ],
+    "problemsTitle": "Common Problems",
+    "problems": [
+      {
+        "title": "App not found in the store",
+        "text": "App availability can change by region and device. Use the official portal in your browser, and only use a third-party app that the portal or government sources point to."
+      },
+      {
+        "title": "App crashes or shows blank results",
+        "text": "Clear the cache, refresh the page and your phone, or switch between Wi-Fi and mobile data. If it keeps failing, use the web portal."
+      },
+      {
+        "title": "Telugu text looks broken",
+        "text": "Update your phone's system fonts and language packs, and make sure the portal language is set to Telugu."
+      }
+    ],
+    "ctaTitle": "Open Village Map on the Official Portal",
+    "ctaText": "Use District → Mandal → Village on meebhoomi.ap.gov.in to view the map or FMB for your survey number. Confirm every detail on the government site.",
+    "reqList": [
+      "A phone, tablet or computer with a normal web browser",
+      "District, Mandal and Village names for the land",
+      "Survey number when the portal asks for it",
+      "Stable internet to load map or PDF views"
+    ],
+    "troubleTitle": "Common map problems",
+    "trouble": [
+      {
+        "title": "Map does not load",
+        "text": "Refresh the page, switch network, or try Chrome/Firefox. Peak hours can slow the government portal."
+      },
+      {
+        "title": "Wrong village shown",
+        "text": "Go back and re-select District → Mandal → Village carefully. Similar village names exist across mandals."
+      },
+      {
+        "title": "Need certified copy",
+        "text": "Online views may not replace certified extracts. Ask the revenue office or MeeSeva for certified documents when required."
+      }
+    ],
+    "installSteps": [
+      "Open https://meebhoomi.ap.gov.in/ in your browser.",
+      "Choose the LP Map / FMB / Village Map option (Telugu: మీ L.P Map/FMB/గ్రామ పటం).",
+      "Select District → Mandal → Village.",
+      "Choose village map or FMB by survey number when prompted.",
+      "Enter captcha if asked and submit.",
+      "View the map or PDF on screen and print or save if the portal allows."
+    ],
+    "installTitle": "How to view Village Map / FMB on Meebhoomi"
+  },
+  "Pc": {
+    "h1": "Meebhoomi Village Map & FMB Online",
+    "intro": "Meebhoomi lets Andhra Pradesh citizens view village maps, LP maps and FMB (Field Measurement Book) sketches online. This guide explains how to open map services on the official portal meebhoomi.ap.gov.in — a government website, not an app store download.",
+    "whyTitle": "Why Village Map and FMB matter",
+    "whyP": "Village maps and FMB sketches help you see parcel shape and location alongside 1B and Adangal text records. They support basic verification before property decisions — always treat the official portal as the source of truth.",
+    "reqTitle": "What you need",
+    "req": [
+      "A phone, tablet or computer with a normal web browser",
+      "District, Mandal and Village names for the land",
+      "Survey number when the portal asks for it",
+      "Stable internet to load map or PDF views"
+    ],
+    "stepsTitle": "How to view Village Map / FMB on Meebhoomi",
+    "steps": [
+      "Open https://meebhoomi.ap.gov.in/ in your browser.",
+      "Choose the LP Map / FMB / Village Map option (Telugu: మీ L.P Map/FMB/గ్రామ పటం).",
+      "Select District → Mandal → Village.",
+      "Choose village map or FMB by survey number when prompted.",
+      "Enter captcha if asked and submit.",
+      "View the map or PDF on screen and print or save if the portal allows."
+    ],
+    "tipsTitle": "Tips for map searches",
+    "tips": [
+      "Maps are reference views from the revenue department — always verify with official staff when buying or selling land.",
+      "If the map is blank, try another browser or check that the village selection is correct.",
+      "For cadastral / Bhu Naksha style maps, use the related official AP mapping services linked from government pages.",
+      "Keep a note of survey number and date when you print a map extract."
+    ],
+    "problemsTitle": "Common Problems",
+    "problems": [
+      {
+        "title": "App not found in the store",
+        "text": "App availability can change by region and device. Use the official portal in your browser, and only use a third-party app that the portal or government sources point to."
+      },
+      {
+        "title": "App crashes or shows blank results",
+        "text": "Clear the cache, refresh the page and your phone, or switch between Wi-Fi and mobile data. If it keeps failing, use the web portal."
+      },
+      {
+        "title": "Telugu text looks broken",
+        "text": "Update your phone's system fonts and language packs, and make sure the portal language is set to Telugu."
+      }
+    ],
+    "ctaTitle": "Open Village Map on the Official Portal",
+    "ctaText": "Use District → Mandal → Village on meebhoomi.ap.gov.in to view the map or FMB for your survey number. Confirm every detail on the government site.",
+    "reqList": [
+      "A phone, tablet or computer with a normal web browser",
+      "District, Mandal and Village names for the land",
+      "Survey number when the portal asks for it",
+      "Stable internet to load map or PDF views"
+    ],
+    "troubleTitle": "Common map problems",
+    "trouble": [
+      {
+        "title": "Map does not load",
+        "text": "Refresh the page, switch network, or try Chrome/Firefox. Peak hours can slow the government portal."
+      },
+      {
+        "title": "Wrong village shown",
+        "text": "Go back and re-select District → Mandal → Village carefully. Similar village names exist across mandals."
+      },
+      {
+        "title": "Need certified copy",
+        "text": "Online views may not replace certified extracts. Ask the revenue office or MeeSeva for certified documents when required."
+      }
+    ],
+    "installSteps": [
+      "Open https://meebhoomi.ap.gov.in/ in your browser.",
+      "Choose the LP Map / FMB / Village Map option (Telugu: మీ L.P Map/FMB/గ్రామ పటం).",
+      "Select District → Mandal → Village.",
+      "Choose village map or FMB by survey number when prompted.",
+      "Enter captcha if asked and submit.",
+      "View the map or PDF on screen and print or save if the portal allows."
+    ],
+    "installTitle": "How to view Village Map / FMB on Meebhoomi"
+  },
+  "Ios": {
+    "h1": "Meebhoomi Adangal: How to Check the Village Adangal Online",
+    "intro": "The Adangal is the village-level account that records who cultivates each survey number, what crop is grown and how it is irrigated. Farmers need it for crop loans, insurance and scheme benefits. This guide explains how to open it on the official Meebhoomi portal and how to read it alongside the 1-B.",
+    "whyTitle": "Why the Adangal Matters",
+    "whyP": "The 1-B tells you who owns land, but the Adangal tells you who is working it. Banks, agriculture officers and insurance schemes use the Adangal to confirm that a crop was actually grown and by whom. If the Adangal is blank or wrong, a farmer can miss a loan or a claim, so it is worth checking before each season.",
+    "stepsTitle": "Steps to Check Adangal Online",
+    "steps": [
+      "Open https://meebhoomi.ap.gov.in/ and confirm the .gov.in address.",
+      "Choose the Adangal option from the services menu.",
+      "Select the district, mandal and revenue village.",
+      "Search using the survey number or khata number.",
+      "Enter the value, complete the captcha and submit.",
+      "Review the cultivator name, crop, season, extent and source of irrigation for your survey number.",
+      "Save or print the page, and compare it with the 1-B and the passbook."
+    ],
+    "tipsTitle": "Adangal Reading Tips",
+    "tips": [
+      "The cultivator can differ from the owner when land is leased, and that is not automatically an error.",
+      "Check the season and year shown so you are looking at the right entry.",
+      "Verify the extent matches the 1-B, because mismatches can block scheme payments.",
+      "If crop entries are missing, ask the Village Revenue Officer how crop booking is done in your village."
+    ],
+    "troubleTitle": "Adangal Troubleshooting",
+    "trouble": [
+      {
+        "title": "No Adangal entries found",
+        "text": "Try the khata number, double-check the village name and ask the VRO whether the village data has been updated for the current year."
+      },
+      {
+        "title": "Wrong cultivator or crop",
+        "text": "Do not edit it online. Raise it with the Village Revenue Officer or mandal revenue office, with supporting documents such as a lease or crop photographs if requested."
+      },
+      {
+        "title": "Page will not load",
+        "text": "Try a different browser, clear the cache and retry at a quieter time. Use only the official portal."
+      }
+    ],
+    "ctaTitle": "Open the Official Adangal Service",
+    "ctaText": "View Adangal on meebhoomi.ap.gov.in with District, Mandal, Village and Khata number. meebhoomi.org only explains the steps."
+  },
+  "About": {
+    "h1": "About Meebhoomi.org",
+    "intro": "Meebhoomi.org is an independent educational website that explains how to use Meebhoomi AP (మీ భూమి), the Andhra Pradesh government's land records portal. We write step-by-step guides so that landowners, farmers and property buyers can find their 1-B, Adangal and village maps without confusion.",
+    "p1": "We started this site after noticing that many people struggle with the same questions: which record to open, what a column means and who to approach when a detail is wrong. Our goal is to answer those questions in plain English, with Telugu terms where they help.",
+    "p2": "Meebhoomi.org is not owned, operated or endorsed by the Government of Andhra Pradesh. The official portal is https://meebhoomi.ap.gov.in/, and all records should be viewed and verified there.",
+    "coverTitle": "What We Cover",
+    "cover": [
+      "How to check 1-B / ROR and Adangal on the official portal",
+      "Reading village maps and FMB sketches",
+      "Aadhaar seeding status and the e-passbook",
+      "ROFR information and land dispute checks",
+      "How corrections work through Webland, MeeSeva and revenue offices"
+    ],
+    "coverItems": [
+      "How to check 1-B / ROR and Adangal on the official portal",
+      "Reading village maps and FMB sketches",
+      "Aadhaar seeding status and the e-passbook",
+      "ROFR information and land dispute checks",
+      "How corrections work through Webland, MeeSeva and revenue offices"
+    ],
+    "approachTitle": "Our Approach",
+    "approachP": "We write from the official portal's public pages, explain what each record shows and are honest about what they do not prove. We avoid copying other sites, we review guides when the portal's layout changes and we never ask for sensitive details such as Aadhaar numbers, OTPs or payments.",
+    "touchTitle": "Get in Touch",
+    "touchP": "Found an outdated step or have a suggestion? Email support@meebhoomi.org. We cannot edit land records, but we will gladly improve our guides."
+  },
+  "Contact": {
+    "h1": "Contact Meebhoomi.org",
+    "intro": "Use the email address below for feedback on our guides, outdated information or general questions about how to use the Meebhoomi portal. For problems with an actual land record, please contact your Village Revenue Officer, MeeSeva centre or mandal revenue office.",
+    "emailTitle": "Email",
+    "emailP": "Write to support@meebhoomi.org.",
+    "responseTitle": "Response Time",
+    "responseP": "We usually reply within two to three working days. Please do not send Aadhaar numbers, OTPs or copies of land documents by email.",
+    "subtitle": "Questions about our Meebhoomi AP guides, feedback or privacy requests.",
+    "emailText": "Email our team and we will respond within a few working days. We cannot access or change government land records."
+  },
+  "Privacy": {
+    "h1": "Privacy Policy",
+    "intro": "This privacy policy explains how Meebhoomi.org handles information. We are an independent guide site and do not operate the government portal.",
+    "sections": [
+      {
+        "title": "Information We Collect",
+        "body": "We may collect basic, anonymous usage data such as pages viewed, device type and approximate location through analytics. If you email us, we receive your email address and the message you send."
+      },
+      {
+        "title": "What We Do Not Collect",
+        "body": "We never ask for your Aadhaar number, OTP, bank details or land documents. Please do not share these with us. Land record searches take place on the official portal, not on this site."
+      },
+      {
+        "title": "How We Use Information",
+        "body": "We use analytics data to understand which guides are useful and to improve them. We use emails only to reply to your question. We do not sell your personal information."
+      },
+      {
+        "title": "Cookies",
+        "body": "This site may use cookies for basic functionality and analytics. You can disable cookies in your browser settings, although some features may work differently."
+      },
+      {
+        "title": "Third-Party Links",
+        "body": "We link to the official Meebhoomi portal and other government sites. Their privacy practices are their own, and we recommend reading them before entering information."
+      },
+      {
+        "title": "Contact",
+        "body": "For privacy questions, write to support@meebhoomi.org."
+      }
+    ],
+    "updated": "Last updated: 28 November 2026"
+  },
+  "Disclaimer": {
+    "h1": "Disclaimer",
+    "intro": "Please read this disclaimer before using the information on Meebhoomi.org.",
+    "sections": [
+      {
+        "title": "Not a Government Website",
+        "body": "Meebhoomi.org is an independent educational guide. It is not affiliated with, endorsed by or connected to the Government of Andhra Pradesh, the Revenue Department or the official Meebhoomi portal."
+      },
+      {
+        "title": "Official Source",
+        "body": "The official land records portal is https://meebhoomi.ap.gov.in/. Always verify records and procedures there or at your local revenue office."
+      },
+      {
+        "title": "Information Only, Not Legal Advice",
+        "body": "Our guides are for general information. They are not legal, financial or professional advice. Online records do not by themselves prove ownership, and you should consult a qualified lawyer before buying, selling or disputing land."
+      },
+      {
+        "title": "Accuracy and Changes",
+        "body": "Government portals change their layout, menus and rules. We update our guides regularly but cannot guarantee that every step matches the current portal."
+      },
+      {
+        "title": "No Record Changes",
+        "body": "We cannot view, edit or correct any land record. Corrections are made by authorised officials through the Webland system after an application at MeeSeva or the mandal revenue office."
+      },
+      {
+        "title": "Trademarks",
+        "body": "Names such as Meebhoomi and Mee Seva belong to their respective owners. They are used here only to describe the services we explain."
+      }
+    ],
+    "subtitle": "Meebhoomi.org is an independent guide and is not affiliated with the Government of Andhra Pradesh."
+  },
+  "NotFound": {
+    "h1": "Page Not Found",
+    "text": "The page you are looking for may have moved or no longer exists. You can return to the Meebhoomi AP guide home page or open the official portal.",
+    "home": "Back to Home",
+    "title": "404",
+    "heading": "Page Not Found"
+  },
+  "Blog": {
+    "h1": "Meebhoomi AP Blog",
+    "intro": "Practical guides on checking land details, portal access, Aadhaar linking, e-passbook, ROFR and land disputes in Andhra Pradesh.",
+    "readMore": "Read More",
+    "minRead": "min read",
+    "backToBlog": "Back to Blog",
+    "relatedTitle": "Related Articles"
+  },
+  "Error": {
+    "title": "Something went wrong",
+    "message": "An unexpected error occurred while loading this page. Please try again, or return to the home page.",
+    "retry": "Try again",
+    "home": "Back to Home"
+  },
+  "Webland": {
+    "h1": "Webland AP: What It Is and How It Differs from Meebhoomi",
+    "intro": "Webland is the Andhra Pradesh Revenue Department's back-office system where authorised officials maintain land records. Meebhoomi is the public window that lets anyone read those records. This guide explains the difference, who actually logs in to Webland, and what ordinary citizens should do instead.",
+    "whyTitle": "What Webland AP does",
+    "whyP": "Webland is where land data is created and changed: mutations after a sale or inheritance, corrections to names and extents, and updates that later appear on Meebhoomi as 1-B or Adangal. Citizens do not edit records here. Think of Webland as the register that officials write in, and Meebhoomi as the copy you can read.",
+    "loginTitle": "Official Webland login",
+    "loginP": "The official login page is https://webland.ap.gov.in/LoginPage.aspx. Some departments also refer to a second Webland address (often called webland2). Only use links published on ap.gov.in or shared by your Tahsildar office, and never enter your credentials on a look-alike site.",
+    "whoTitle": "Who uses Webland",
+    "whoP": "Webland accounts are issued to authorised revenue staff such as VROs, Mandal Revenue Officers and higher officials. If you are a landowner, farmer or buyer, you normally do not have a Webland login. Citizens usually submit correction requests through a MeeSeva centre, and the officials process them inside Webland.",
+    "reqTitle": "Before you start",
+    "req": [
+      "Decide whether you need to view a record (use Meebhoomi) or change one (apply through MeeSeva)",
+      "Keep your survey number, village, mandal and district details ready",
+      "Keep supporting papers such as the registered deed, pattadar passbook or succession documents",
+      "If you are an official, keep your issued user ID and password handy"
+    ],
+    "stepsTitle": "MeeSeva or Webland: what citizens should do",
+    "steps": [
+      "First check the current record on https://meebhoomi.ap.gov.in/ using the 1-B or Adangal option to see exactly what is wrong or outdated.",
+      "If the record is correct and you only need a copy, print or save it from Meebhoomi. No Webland login is needed.",
+      "If a name, extent or classification must change, visit your nearest MeeSeva centre and apply for the matching service such as mutation or correction.",
+      "Note the application number you receive and track progress using the Application Status option on Meebhoomi.",
+      "If the application stalls, contact the Mandal Revenue Office with your application number and documents.",
+      "Only officials with issued credentials should open the Webland login page to process the request."
+    ],
+    "servicesTitle": "Services handled in Webland",
+    "services": [
+      "Mutation of land after registration, succession or partition",
+      "Ownership and pattadar name updates",
+      "Passbook-related administration, such as issuing or correcting pattadar passbook data",
+      "Correction of extent, survey number linkage and land classification",
+      "Verification and approval workflows between VRO, MRO and higher offices"
+    ],
+    "tipsTitle": "Tips",
+    "tips": [
+      "Never share a Webland password or OTP with agents or third-party websites.",
+      "Take printed copies of the Meebhoomi record before and after a correction so you can compare them.",
+      "Processing times depend on the office, so keep your application number safe.",
+      "meebhoomi.org is an independent guide and cannot log in to Webland or change records for you."
+    ],
+    "problemsTitle": "Common problems",
+    "problems": [
+      {
+        "title": "Webland page does not load",
+        "text": "Government sites can be slow or down for maintenance. Try again later or use a different browser."
+      },
+      {
+        "title": "Login rejected",
+        "text": "Citizen accounts are not issued for Webland. If you are staff, contact your district NIC or revenue office to reset credentials."
+      },
+      {
+        "title": "Record still wrong after correction",
+        "text": "Allow time for the change to sync, then recheck Meebhoomi. If it still shows old data, raise it with the Mandal Revenue Office."
+      }
+    ],
+    "portalTitle": "View records on Meebhoomi",
+    "portalP": "For public viewing of 1-B, Adangal and maps, use the official Meebhoomi portal.",
+    "portalLink": "Open Meebhoomi portal",
+    "faqTitle": "Webland AP FAQs",
+    "faqs": [
+      {
+        "q": "Is Webland the same as Meebhoomi?",
+        "a": "No. Webland is the internal system officials use to update records, while Meebhoomi is the public site for viewing 1-B, Adangal and maps."
+      },
+      {
+        "q": "Can a citizen log in to Webland AP?",
+        "a": "Webland is intended for authorised revenue officials. Citizens normally apply for changes through MeeSeva and then track the application on Meebhoomi."
+      },
+      {
+        "q": "Where do I apply for mutation or correction?",
+        "a": "Submit the request at a MeeSeva centre with your documents. The Revenue Department then processes it through its own systems."
+      },
+      {
+        "q": "Is meebhoomi.org the official Webland site?",
+        "a": "No. meebhoomi.org is an independent informational guide. The official login is on webland.ap.gov.in."
+      }
+    ],
+    "ctaTitle": "Go to the official Webland login",
+    "ctaText": "Use this link only if you are an authorised official. Everyone else can check records on Meebhoomi and apply for changes via MeeSeva.",
+    "ctaLogin": "Open Webland login",
+    "ctaGuide": "Read the 1-B guide"
+  },
+  "BhuNaksha": {
+    "h1": "Bhu Naksha AP: Cadastral Maps, Village Map and FMB on Meebhoomi",
+    "intro": "Bhu Naksha is the general name for digital cadastral land maps that show parcel boundaries. In Andhra Pradesh, the practical way to see these maps is through the LP Map / FMB / Village Map option on the official Meebhoomi portal. This guide explains how the terms relate and how to open the map for your survey number.",
+    "whyTitle": "How Bhu Naksha relates to AP land maps",
+    "whyP": "Bhu Naksha refers to the national idea of digitised village and parcel maps. In Andhra Pradesh, village maps, LP (Land Parcel) maps and FMB (Field Measurement Book) sketches are published through Meebhoomi, next to the 1-B and Adangal text records. Together they let you match a written entry with the shape and position of the plot.",
+    "reqTitle": "What you need",
+    "req": [
+      "A phone, tablet or computer with a regular browser",
+      "District, Mandal and Village names",
+      "Survey number of the land parcel",
+      "A stable internet connection to load map or PDF views"
+    ],
+    "stepsTitle": "How to view the map on Meebhoomi",
+    "steps": [
+      "Open https://meebhoomi.ap.gov.in/ in your browser.",
+      "Select the LP Map / FMB / Village Map option from the services list.",
+      "Choose your District, then Mandal, then Village.",
+      "Pick the survey number or the village map view, depending on what the portal offers.",
+      "Enter the captcha if asked and submit.",
+      "Zoom, view or download the map and compare it with your 1-B and Adangal records."
+    ],
+    "featuresTitle": "What the maps help you see",
+    "features": [
+      "Parcel shape and approximate boundaries for a survey number",
+      "Neighbouring survey numbers and village layout",
+      "FMB sketches with field measurements",
+      "A visual cross-check against 1-B and Adangal entries"
+    ],
+    "tipsTitle": "Tips",
+    "tips": [
+      "Maps are reference views. For legal boundary disputes, rely on a licensed surveyor and the Revenue Department.",
+      "Check the survey number spelling and any sub-division suffix before searching.",
+      "Save or print the map along with the 1-B for your records.",
+      "If a map is missing for your village, ask the Mandal Revenue Office."
+    ],
+    "problemsTitle": "Common problems",
+    "problems": [
+      {
+        "title": "Map does not load",
+        "text": "Try another browser, disable heavy extensions and retry when traffic is lower."
+      },
+      {
+        "title": "Survey number not found",
+        "text": "Re-check the district, mandal and village, and try the parent survey number without sub-division."
+      },
+      {
+        "title": "Map differs from ground reality",
+        "text": "Digitised maps may be older than recent changes. Request a field survey through the revenue office."
+      }
+    ],
+    "faqTitle": "Bhu Naksha AP FAQs",
+    "faqs": [
+      {
+        "q": "Is Bhu Naksha the same as Meebhoomi?",
+        "a": "Bhu Naksha is a general term for digital cadastral maps. In Andhra Pradesh, the map views are available on the Meebhoomi portal under LP Map / FMB / Village Map."
+      },
+      {
+        "q": "Can I see my survey number boundary online?",
+        "a": "Yes, where the map has been digitised. Select your District, Mandal and Village on Meebhoomi, then search by survey number."
+      },
+      {
+        "q": "Is the online map legally final?",
+        "a": "No. It is a reference view. For legal matters, consult the Revenue Department or a licensed surveyor."
+      },
+      {
+        "q": "Is meebhoomi.org the official map site?",
+        "a": "No. It is an independent guide. Official maps are on meebhoomi.ap.gov.in."
+      }
+    ],
+    "ctaTitle": "Open the official map service",
+    "ctaText": "View LP Map, FMB and village maps on the Government of Andhra Pradesh portal.",
+    "ctaPortal": "Open Meebhoomi portal",
+    "ctaGuide": "Read the Village Map guide"
+  }
+}
